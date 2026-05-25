@@ -129,6 +129,18 @@
     color: rgba(245, 230, 211, 0.8);
     font-size: 14px;
   }
+  .new-badge {
+    display: inline-block;
+    background: rgba(245, 197, 66, 0.2);
+    color: #fbbf24;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 10px;
+    margin-left: 6px;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+  }
   .footer {
     text-align: center;
     padding: 32px 16px;
@@ -175,8 +187,8 @@
 <div class="card">
   <h2 data-lang="ko">📖 사용 설명서</h2>
   <h2 data-lang="en">📖 User Manual</h2>
-  <p data-lang="ko">앱 사용법 전체를 정리해놨어요. 처음 쓰시는 분도 차근차근 따라할 수 있어요.</p>
-  <p data-lang="en">A complete guide to using the app — easy to follow even for first-time users.</p>
+  <p data-lang="ko">앱 사용법 전체를 정리해놨어요. 자장가·백색소음, 소아과용 PDF 등 최근 추가된 기능까지 모두 담겨 있어요.</p>
+  <p data-lang="en">A complete guide to using the app — including the latest features like Lullabies &amp; White Noise and Pediatric PDF export.</p>
   <ul class="link-list">
     <li><a href="https://owlyview.github.io/owly-manual/index.html">🇰🇷 한국어 사용 설명서</a></li>
     <li><a href="https://owlyview.github.io/owly-manual/en.html">🇺🇸 English User Manual</a></li>
@@ -202,12 +214,20 @@
       <p>뷰어폰의 오울리뷰 알림 권한이 허용되어 있는지 확인해주세요. 설정 → 앱 → Owly View → 알림에서 켤 수 있어요. 또한 둥지 설정에서 "백그라운드 알림"이 켜져 있어야 화면이 꺼졌을 때도 알림이 와요.</p>
     </details>
     <details>
+      <summary>🌬️ 자장가 · 백색소음은 어떻게 써요?<span class="new-badge">NEW</span></summary>
+      <p>뷰어폰 헤더 오른쪽 위 <strong>🌬️ 백색소음</strong> 버튼을 누르면 모달이 올라와요. 자장가 3곡(브람스·슈베르트·파헨벨)과 백색소음 6종(화이트·핑크·브라운·빗소리·파도·딥슬립)이 있어요. 트랙을 고르면 <strong>허브폰 스피커</strong>에서 재생돼요 — 뷰어폰은 리모컨 역할만 합니다. 볼륨과 타이머(30분 / 1시간 / 8시간 / 무한)도 뷰어폰에서 조절돼요.<br><br>참고: 음악 재생 중에는 우는 소리 감지가 자동으로 일시정지돼요(마이크가 자기 소리를 우는 소리로 잡지 않도록). 얼굴 감지와 온·습도 알림은 정상 동작합니다.<br><br>영상이 연결되기 전에 누르면 "영상 먼저 시작해주세요" 안내가 떠요. 자세한 사용법은 사용 설명서의 <strong>11번 페이지(자장가 &amp; 백색소음)</strong>를 참고해주세요.</p>
+    </details>
+    <details>
+      <summary>📤 소아과용 PDF는 어떻게 만들어요?<span class="new-badge">NEW</span></summary>
+      <p>육아 상자 메인 화면 맨 아래의 보라색 <strong>📤 소아과용 PDF 만들기</strong> 버튼을 누르세요. 지난 일주일의 응아·수유·수면·체온·약·성장 데이터를 한 페이지 PDF로 묶어줘요. 의사 선생님이 5초 안에 훑어볼 수 있게 디자인했어요.<br><br>오늘 기록 타임라인에 길게 눌러 적어둔 메모(예: "응아가 평소보다 묽음")도 PDF에 같이 들어가니, 진료 직전에 만들어서 보여주시면 진료 시간이 훨씬 단축돼요.</p>
+    </details>
+    <details>
       <summary>육아 상자 데이터가 사라졌어요</summary>
-      <p>육아 상자 데이터는 기기에만 저장돼요. 앱을 삭제하거나 기기를 바꾸면 사라질 수 있어요. 육아 상자 → 데이터 관리 → 백업으로 미리 저장해두시는 걸 권장드려요.</p>
+      <p>육아 상자 데이터는 기기에만 저장돼요. 앱을 삭제하거나 기기를 바꾸면 사라질 수 있어요. 4개 카드(🍼 수유 · 🌙 수면 · 💩 기저귀 · ❤️ 건강) 모두 해당돼요. 육아 상자 → 데이터 관리 → 백업으로 미리 저장해두시는 걸 권장드려요.</p>
     </details>
     <details>
       <summary>이 앱이 의료기기인가요?</summary>
-      <p>아니요. Owly View는 모니터링 보조 도구이며 의료기기가 아니에요. 영아돌연사증후군(SIDS) 등 어떤 질환도 진단하거나 예방하지 않습니다. 어떤 모니터도 보호자의 직접 관찰을 대체할 수 없다는 점 꼭 기억해주세요.</p>
+      <p>아니요. Owly View는 모니터링 보조 도구이며 의료기기가 아니에요. 영아돌연사증후군(SIDS) 등 어떤 질환도 진단하거나 예방하지 않습니다. 소아과용 PDF 기능 역시 진료 보조 자료일 뿐, 진단 결과가 아니에요. 어떤 모니터도 보호자의 직접 관찰을 대체할 수 없다는 점 꼭 기억해주세요.</p>
     </details>
     <details>
       <summary>데이터를 모두 삭제하고 싶어요</summary>
@@ -226,19 +246,27 @@
     </details>
     <details>
       <summary>I'm not receiving notifications</summary>
-      <p>Please make sure notifications are enabled for Owly View on the Viewer phone. Go to Settings → Owly View → Notifications. Also, in the in-app Settings (둥지 설정), make sure "Background Notifications" is enabled to receive alerts when the screen is off.</p>
+      <p>Please make sure notifications are enabled for Owly View on the Viewer phone. Go to Settings → Owly View → Notifications. Also, in the in-app Nest Settings, make sure "Background Notifications" is enabled to receive alerts when the screen is off.</p>
     </details>
     <details>
-      <summary>My Parenting Box data disappeared</summary>
-      <p>Parenting Box data is stored only on your device. It may be lost if you uninstall the app or change devices. We recommend backing up via Parenting Box → Data Management → Backup.</p>
+      <summary>🌬️ How do I use Lullabies &amp; White Noise?<span class="new-badge">NEW</span></summary>
+      <p>Tap the <strong>🌬️ SOUNDS</strong> button at the top-right of the Viewer phone header, and a modal slides up. There are 3 lullabies (Brahms, Schubert, Pachelbel) and 6 white noise tracks (White, Pink, Brown, Rain, Ocean, Deep Sleep). When you pick a track, the audio plays through the <strong>Hub phone's speaker</strong> — the Viewer phone is just the remote control. Volume and timer (30 min / 1 hr / 8 hr / ∞) can also be adjusted from the Viewer.<br><br>Note: while music is playing, cry detection auto-pauses (so the mic doesn't pick up its own audio as crying). Face detection and temperature/humidity alerts continue to work normally.<br><br>If you tap the button before the video connects, you'll see "Start video first." For full details, see <strong>page 11 (Lullabies &amp; White Noise)</strong> in the user manual.</p>
+    </details>
+    <details>
+      <summary>📤 How do I make the Pediatric PDF?<span class="new-badge">NEW</span></summary>
+      <p>At the bottom of the Baby Care Box main screen, tap the purple <strong>📤 Make Pediatric PDF</strong> button. It bundles your last week of diaper, feeding, sleep, temperature, medication, and growth data into a one-page PDF, designed so a pediatrician can scan it in 5 seconds.<br><br>Memos you've added by long-pressing entries on today's timeline (e.g., "softer than usual") are also included in the PDF — so making it right before a visit will save you significant time at the doctor's office.</p>
+    </details>
+    <details>
+      <summary>My Baby Care Box data disappeared</summary>
+      <p>Baby Care Box data is stored only on your device. It may be lost if you uninstall the app or change devices. All 4 cards (🍼 Feeding · 🌙 Sleep · 💩 Diaper · ❤️ Health) are affected. We recommend backing up via Baby Care Box → Data Management → Backup.</p>
     </details>
     <details>
       <summary>Is this a medical device?</summary>
-      <p>No. Owly View is a monitoring aid, not a medical device. It does not diagnose or prevent any condition, including SIDS. Please remember that no monitor can replace direct supervision by a caregiver.</p>
+      <p>No. Owly View is a monitoring aid, not a medical device. It does not diagnose or prevent any condition, including SIDS. The Pediatric PDF feature is also just a reference for your doctor's visit, not a diagnostic result. Please remember that no monitor can replace direct supervision by a caregiver.</p>
     </details>
     <details>
       <summary>I want to delete all my data</summary>
-      <p>You can clear local data via Parenting Box → Data Management → Delete All Records. Uninstalling the app will remove all data stored on your device. For additional data deletion requests, please contact owlyview@gmail.com.</p>
+      <p>You can clear local data via Baby Care Box → Data Management → Delete All Records. Uninstalling the app will remove all data stored on your device. For additional data deletion requests, please contact owlyview@gmail.com.</p>
     </details>
   </div>
 </div>
