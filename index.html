@@ -122,6 +122,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 .step-num{min-width:24px;height:24px;border-radius:50%;background:var(--b-warm);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;}
 .step-dot{min-width:22px;height:22px;border-radius:50%;background:var(--b-warm);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;}
 
+
 /* ── page01 ── */
 .star{position:absolute;border-radius:50%;background:#fef08a;}
 .lang-btn{position:absolute;top:50px;right:11px;border:1.5px dashed #334155;border-radius:14px;padding:2px 7px;font-size:7px;color:#94a3b8;display:flex;align-items:center;gap:2px;}
@@ -256,6 +257,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 .badge-battery{background:rgba(69,26,3,0.8);border-color:rgba(180,83,9,0.5);color:#fcd34d;}
 .badge-signal{background:rgba(6,78,59,0.5);border-color:rgba(16,185,129,0.4);color:#6ee7b7;}
 .badge-alarm{background:rgba(69,26,3,0.8);border-color:rgba(180,83,9,0.5);color:#fde68a;}
+.badge-sounds{background:rgba(120,53,15,0.5);border-color:rgba(251,146,60,0.5);color:#fdba74;}
 .panels-row{display:flex;gap:5px;margin-bottom:8px;}
 .ai-panel{flex:1.3;background:rgba(26,9,2,0.7);border:1.5px dashed rgba(180,83,9,0.4);border-radius:10px;padding:6px 7px;}
 .env-panel{flex:1;background:rgba(26,9,2,0.7);border:1.5px dashed rgba(180,83,9,0.4);border-radius:10px;padding:6px 7px;position:relative;overflow:hidden;}
@@ -371,30 +373,38 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 .et-name{font-size:11px;font-weight:700;color:var(--b-deep);}
 .et-desc{font-size:10px;color:var(--muted);}
 
-/* ── page08 magicbox ── */
+/* ── page08 magicbox (v18.1 4-card 구조) ── */
 .mb-header{background:rgba(46,16,5,0.8);border-bottom:1.5px dashed rgba(180,83,9,0.3);padding:8px 10px;margin:-2px -12px 10px;text-align:center;}
 .mb-header-icon{font-size:24px;margin-bottom:3px;}
 .mb-header-title{font-size:11px;font-weight:700;color:#fde68a;margin-bottom:1px;}
 .mb-header-sub{font-size:7.5px;color:rgba(253,230,138,0.6);}
 .mb-header-baby{font-size:8px;color:#fbbf24;margin-top:3px;}
-.overview-card{background:linear-gradient(135deg,rgba(69,26,3,0.4),rgba(46,16,5,0.8));border:1.5px dashed rgba(251,191,36,0.3);border-radius:14px;padding:10px;margin-bottom:8px;}
-.ov-label{font-size:7.5px;font-weight:700;color:rgba(253,230,138,0.8);margin-bottom:8px;}
-.donut-area{display:flex;justify-content:center;margin-bottom:8px;}
-.ov-stats{display:flex;justify-content:center;gap:12px;}
-.ov-stat{text-align:center;}
-.ov-stat-label{font-size:6.5px;color:rgba(180,83,9,0.7);display:block;}
-.ov-stat-val{font-size:9px;font-weight:700;color:#fde68a;}
+.top-strip{background:linear-gradient(90deg,rgba(120,53,15,0.4),rgba(69,26,3,0.3));border:1px dashed rgba(251,191,36,0.3);border-radius:10px;padding:6px 8px;margin-bottom:8px;display:flex;justify-content:space-between;font-size:7px;color:rgba(253,230,138,0.85);}
+.ts-item{display:flex;flex-direction:column;align-items:center;gap:1px;}
+.ts-label{color:rgba(180,83,9,0.7);font-weight:700;}
+.ts-val{color:#fde68a;font-weight:700;}
+.timeline-card{background:rgba(46,16,5,0.6);border:1.5px dashed rgba(180,83,9,0.35);border-radius:12px;padding:8px 10px;margin-bottom:8px;}
+.tl-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;}
+.tl-title{font-size:8px;font-weight:700;color:#fbbf24;letter-spacing:0.5px;}
+.tl-more{font-size:7px;color:rgba(180,83,9,0.7);}
+.tl-row{display:flex;align-items:flex-start;gap:6px;padding:3px 0;border-bottom:1px dashed rgba(180,83,9,0.15);font-size:7.5px;}
+.tl-row:last-child{border-bottom:none;}
+.tl-time{color:rgba(253,230,138,0.55);min-width:38px;font-weight:700;}
+.tl-event{color:#fde68a;flex:1;}
+.tl-memo{display:block;font-size:6.5px;color:rgba(251,146,60,0.7);margin-top:1px;font-style:italic;}
 .feat-card{border-radius:12px;padding:9px 12px;margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;border:1.5px dashed;}
-.fc-wizard{background:rgba(88,28,135,0.25);border-color:rgba(167,139,250,0.3);}
 .fc-bottle{background:rgba(120,53,15,0.3);border-color:rgba(251,191,36,0.3);}
 .fc-sleep{background:rgba(30,27,75,0.4);border-color:rgba(129,140,248,0.3);}
-.fc-medicine{background:rgba(6,78,59,0.25);border-color:rgba(52,211,153,0.3);}
-.fc-growth{background:rgba(120,53,15,0.2);border-color:rgba(251,191,36,0.2);}
+.fc-diaper{background:rgba(76,29,12,0.4);border-color:rgba(217,119,6,0.35);}
+.fc-health{background:rgba(127,29,29,0.25);border-color:rgba(239,68,68,0.3);}
 .fc-left{display:flex;align-items:center;gap:8px;}
 .fc-emoji{font-size:16px;}
 .fc-title{font-size:9px;font-weight:700;color:#fde68a;}
 .fc-sub{font-size:7px;color:rgba(253,230,138,0.5);margin-top:1px;}
 .fc-arrow{font-size:10px;color:rgba(253,230,138,0.3);}
+.pdf-big-btn{background:linear-gradient(90deg,rgba(88,28,135,0.6),rgba(124,58,237,0.5));border:1.5px dashed rgba(167,139,250,0.55);border-radius:12px;padding:11px 12px;text-align:center;margin-top:6px;}
+.pdf-big-title{font-size:9px;font-weight:700;color:#e9d5ff;}
+.pdf-big-sub{font-size:6.5px;color:rgba(216,180,254,0.7);margin-top:1px;}
 .data-btn{background:rgba(0,0,0,0.25);border:1.5px dashed rgba(180,83,9,0.3);border-radius:8px;padding:6px 10px;display:flex;justify-content:space-between;align-items:center;margin-top:4px;}
 .data-btn-label{font-size:8px;font-weight:700;color:rgba(253,230,138,0.7);}
 .data-btn-arr{font-size:9px;color:rgba(253,230,138,0.3);}
@@ -420,6 +430,16 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 .btn-primary{background:linear-gradient(90deg,#f97316,#fbbf24);color:#1a0902;}
 .btn-amber{background:rgba(251,191,36,0.2);border:1.5px dashed rgba(251,191,36,0.4);color:#fde68a;}
 .btn-teal{background:rgba(20,184,166,0.2);border:1.5px dashed rgba(20,184,166,0.4);color:#99f6e4;}
+.btn-coral{background:rgba(244,114,182,0.18);border:1.5px dashed rgba(244,114,182,0.4);color:#fbcfe8;}
+.btn-purple{background:rgba(167,139,250,0.18);border:1.5px dashed rgba(167,139,250,0.4);color:#e9d5ff;}
+.btn-color-row{display:flex;gap:4px;margin-bottom:6px;flex-wrap:wrap;}
+.poop-color-btn{flex:1;min-width:30%;border-radius:7px;padding:5px 4px;text-align:center;font-size:8px;font-weight:700;border:1.5px dashed;}
+.pc-yellow{background:rgba(250,204,21,0.2);border-color:rgba(250,204,21,0.45);color:#fef08a;}
+.pc-green{background:rgba(34,197,94,0.18);border-color:rgba(34,197,94,0.45);color:#bbf7d0;}
+.pc-brown{background:rgba(120,53,15,0.4);border-color:rgba(180,83,9,0.5);color:#fed7aa;}
+.pc-black{background:rgba(15,23,42,0.7);border-color:rgba(100,116,139,0.4);color:#cbd5e1;}
+.pc-red{background:rgba(127,29,29,0.4);border-color:rgba(239,68,68,0.55);color:#fca5a5;}
+.pc-white{background:rgba(255,255,255,0.18);border-color:rgba(255,255,255,0.35);color:#fff;}
 .log-row{display:flex;justify-content:space-between;align-items:center;padding:4px 0;border-bottom:1px dashed rgba(180,83,9,0.2);}
 .log-t{font-size:7.5px;color:rgba(253,230,138,0.85);}
 .log-v{font-size:7.5px;font-weight:700;color:#fbbf24;}
@@ -485,6 +505,35 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 .fam-toggle{width:22px;height:12px;border-radius:6px;background:#f97316;display:flex;align-items:center;justify-content:flex-end;padding:0 1.5px;}
 .fam-toggle-dot{width:9px;height:9px;border-radius:50%;background:#fff;}
 
+/* ── page11 audio modal (자장가/백색소음) ── */
+.audio-modal{background:linear-gradient(180deg,#1a0902,#2e1005);border:2.5px dashed var(--wire);border-radius:24px;padding:14px 12px 12px;position:relative;min-height:520px;}
+.am-grab{width:38px;height:4px;background:rgba(180,83,9,0.4);border-radius:2px;margin:0 auto 8px;}
+.am-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;}
+.am-title{font-size:11px;font-weight:700;color:#fde68a;display:flex;align-items:center;gap:5px;}
+.am-close{font-size:11px;color:rgba(253,230,138,0.5);width:24px;height:24px;background:rgba(69,26,3,0.6);border:1px dashed #5c2e0e;border-radius:6px;display:flex;align-items:center;justify-content:center;}
+.am-tabs{display:flex;gap:6px;margin-bottom:9px;}
+.am-tab{flex:1;padding:6px;text-align:center;font-size:8px;font-weight:700;border-radius:8px;border:1px dashed;}
+.am-tab-on{background:rgba(251,191,36,0.18);border-color:rgba(251,191,36,0.5);color:#fde68a;}
+.am-tab-off{background:rgba(26,9,2,0.4);border-color:rgba(180,83,9,0.3);color:rgba(180,83,9,0.7);}
+.am-track-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px;margin-bottom:8px;}
+.am-track{background:rgba(46,16,5,0.6);border:1.5px dashed rgba(180,83,9,0.4);border-radius:9px;padding:7px 4px;text-align:center;}
+.am-track.playing{background:rgba(251,146,60,0.22);border-color:rgba(251,146,60,0.65);}
+.am-track-emoji{font-size:13px;}
+.am-track-name{font-size:6.5px;font-weight:700;color:#fde68a;margin-top:2px;}
+.am-slider-card{background:rgba(46,16,5,0.4);border:1px dashed rgba(180,83,9,0.3);border-radius:9px;padding:7px 9px;margin-bottom:6px;}
+.am-slider-head{display:flex;justify-content:space-between;font-size:7px;margin-bottom:3px;}
+.am-slider-track{height:4px;background:rgba(0,0,0,0.4);border-radius:2px;position:relative;}
+.am-slider-fill{height:4px;background:#10b981;width:60%;border-radius:2px;}
+.am-slider-thumb{position:absolute;top:-3px;left:58%;width:10px;height:10px;border-radius:50%;background:#fff;border:1.5px solid #10b981;}
+.am-timer-row{display:flex;gap:4px;margin-bottom:8px;}
+.am-timer-btn{flex:1;border-radius:7px;padding:5px;text-align:center;font-size:7.5px;font-weight:700;border:1px dashed;}
+.am-timer-on{background:rgba(251,191,36,0.22);border-color:rgba(251,191,36,0.55);color:#fde68a;}
+.am-timer-off{background:rgba(26,9,2,0.4);border-color:rgba(180,83,9,0.3);color:rgba(253,230,138,0.55);}
+.am-playing-bar{background:linear-gradient(90deg,rgba(127,29,29,0.5),rgba(120,53,15,0.5));border:1px dashed rgba(251,146,60,0.5);border-radius:10px;padding:8px 10px;display:flex;justify-content:space-between;align-items:center;}
+.am-pb-left{font-size:8px;font-weight:700;color:#fde68a;}
+.am-pb-sub{font-size:6.5px;color:rgba(251,146,60,0.85);margin-top:1px;}
+.am-stop-btn{background:rgba(127,29,29,0.6);border:1.5px dashed rgba(239,68,68,0.5);border-radius:8px;padding:5px 11px;font-size:8px;font-weight:700;color:#fca5a5;}
+
 /* ============================================================
    모바일 반응형 (max-width: 700px)
    ============================================================ */
@@ -492,7 +541,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
   .wrap, #page00 .wrap, #page01 .wrap, #page02 .wrap,
   #page03 .wrap, #page03b .wrap, #page04 .wrap, #page05 .wrap,
   #page06 .wrap, #page07 .wrap, #page08 .wrap, #page09 .wrap,
-  #page10 .wrap { padding: 24px 16px 40px; max-width: 100%; }
+  #page10 .wrap, #page11 .wrap { padding: 24px 16px 40px; max-width: 100%; }
   .pg-header { padding: 14px 16px; }
   .hero-title { font-size: 20px !important; }
   .hero-sub { font-size: 13px !important; }
@@ -521,6 +570,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
   .d-arrow { transform: rotate(90deg); }
   div[style*="sticky"] { padding: 8px 16px !important; }
   .ann-list { gap: 14px !important; }
+  .am-track-grid { grid-template-columns: 1fr 1fr !important; }
 }
 
 </style>
@@ -550,12 +600,13 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
     <li><a href="#page08" class="toc-link">08 · 육아 상자</a></li>
     <li><a href="#page09" class="toc-link">09 · 육아 상자 기능 상세</a></li>
     <li><a href="#page10" class="toc-link">10 · 둥지 설정</a></li>
+    <li><a href="#page11" class="toc-link">11 · 자장가 &amp; 백색소음 🆕</a></li>
   </ol>
 </section>
 <div class="page-divider"></div>
 
 <!-- ══════════════════════════════════════════════════════════
-     00 · 오울리뷰 소개
+     00 · 오울리뷰 소개 (v18.1 업데이트 반영)
 ════════════════════════════════════════════════════════════ -->
 <section id="page00" class="manual-section">
 <div class="pg-header">
@@ -572,7 +623,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
           <div class="d-phone">
             <div class="d-box"><div class="icon">📷</div><div class="label">허브폰<br>(카메라)</div></div>
             <div class="d-tag">허브폰</div>
-            <div class="d-note">아기 옆에 두는 폰<br>카메라·마이크 역할</div>
+            <div class="d-note">아기 옆에 두는 폰<br>카메라·마이크·자장가 재생</div>
           </div>
           <div class="d-arrow">
             <svg viewBox="0 0 48 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -584,15 +635,15 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
           <div class="d-phone">
             <div class="d-box"><div class="icon">👁️</div><div class="label">뷰어폰<br>(시청)</div></div>
             <div class="d-tag">뷰어폰</div>
-            <div class="d-note">부모님이 들고 계신 폰<br>영상·알림 수신</div>
+            <div class="d-note">부모님이 들고 계신 폰<br>영상·알림·원격 컨트롤</div>
           </div>
         </div>
         <div class="info-box" style="margin-top:28px;width:100%;">
           <h3>📋 준비물</h3>
           <ul>
-            <li>안드로이드 스마트폰 <strong>2대</strong> (서로 다른 기종도 가능)</li>
+            <li>스마트폰 <strong>2대</strong> (안드로이드/iOS 모두 OK, 서로 다른 기종도 가능)</li>
             <li>두 폰이 <strong>같은 Wi-Fi</strong>에 연결되어 있어야 해요</li>
-            <li>Google Play에서 <strong>Owly View</strong> 검색 후 설치</li>
+            <li>Google Play 또는 App Store에서 <strong>Owly View</strong> 검색 후 설치</li>
           </ul>
         </div>
       </div>
@@ -609,22 +660,22 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
         <li>
           <div class="c-num">2</div>
           <div>
-            <div class="c-title">😢 AI 울음 감지</div>
-            <div class="c-desc">아기 울음소리를 AI가 실시간으로 감지해 뷰어폰에 알림을 보내요. 모든 분석은 기기 안에서만 이루어져요.</div>
+            <div class="c-title">😢 AI 울음 감지 / 👶 AI 얼굴 감지</div>
+            <div class="c-desc">아기 울음소리·얼굴 이탈을 AI가 실시간으로 감지해 뷰어폰에 알림을 보내요. 모든 분석은 기기 안에서만 이루어져요.</div>
           </div>
         </li>
         <li>
           <div class="c-num">3</div>
           <div>
-            <div class="c-title">👶 AI 얼굴 감지</div>
-            <div class="c-desc">아기 얼굴이 카메라에서 보이지 않으면 알림을 드려요. 뒤집히거나 자리를 이탈했을 때 바로 알 수 있어요.</div>
+            <div class="c-title">🎵 자장가 &amp; 백색소음 <span style="color:var(--amber);font-size:10px;">NEW</span></div>
+            <div class="c-desc">뷰어폰에서 원격으로 켜면 <strong>허브폰 스피커에서 자장가·백색소음</strong>이 흘러나와요. 자장가 3곡, 백색소음 6종, 타이머(30분·1시간·8시간·∞) 제공.</div>
           </div>
         </li>
         <li>
           <div class="c-num">4</div>
           <div>
-            <div class="c-title">🦉 육아 상자</div>
-            <div class="c-desc">수유·수면·약 알림·성장 기록을 한 곳에서 관리할 수 있어요. 오울리뷰만의 육아 도우미 기능이에요.</div>
+            <div class="c-title">🎁 육아 상자 — 진료 PDF까지 <span style="color:var(--amber);font-size:10px;">UPDATE</span></div>
+            <div class="c-desc">수유·수면·기저귀·건강(체온·약·성장 측정)을 한 곳에서 관리하고, <strong>소아과 진료용 PDF</strong>로 한 번에 정리해서 의사에게 보여줄 수 있어요.</div>
           </div>
         </li>
         <li>
@@ -644,7 +695,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 <div class="page-divider"></div>
 
 <!-- ══════════════════════════════════════════════════════════
-     01 · 역할 선택
+     01 · 역할 선택 (원본 유지)
 ════════════════════════════════════════════════════════════ -->
 <section id="page01" class="manual-section">
 <div class="pg-header">
@@ -934,7 +985,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 <div class="page-divider"></div>
 
 <!-- ══════════════════════════════════════════════════════════
-     04 · 뷰어 연결하기
+     04 · 뷰어 연결하기 (원본 유지)
 ════════════════════════════════════════════════════════════ -->
 <section id="page04" class="manual-section">
 <div class="pg-header">
@@ -994,7 +1045,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 <div class="page-divider"></div>
 
 <!-- ══════════════════════════════════════════════════════════
-     05 · 마법 거울 & 가족 승인
+     05 · 마법 거울 & 가족 승인 (헤더에 🌬️ 백색소음 버튼 추가)
 ════════════════════════════════════════════════════════════ -->
 <section id="page05" class="manual-section">
 <div class="pg-header">
@@ -1003,13 +1054,14 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 </div>
 <div class="wrap" style="max-width:960px;">
   <h1 class="hero-title"><span>마법 거울</span>로 아기를 보고, 가족 입장도 승인해요</h1>
-  <p class="hero-sub">코드를 처음 입력한 사람이 방장이에요. 방장으로 입장하면 마법 거울(라이브 영상)이 바로 열리고, 이후 다른 가족이 노크하면 화면 상단에 승인 배너가 떠요.</p>
+  <p class="hero-sub">방장으로 입장하면 마법 거울(라이브 영상)이 바로 열리고, 이후 다른 가족이 노크하면 화면 상단에 승인 배너가 떠요. 헤더 우상단에 <strong>🌬️ 백색소음 버튼</strong>이 추가됐어요 (v18).</p>
   <div class="phones-row">
     <div class="phone-block">
       <div class="block-label"><div class="step-dot">A</div> 마법 거울 (방장 기본 화면)</div>
-      <div class="phone" style="background:#2e1005;min-height:520px;overflow:hidden;">
+      <div class="phone" style="background:#2e1005;min-height:540px;overflow:hidden;">
         <div class="notch"></div>
-        <div class="vv-header"><div class="vv-title">🦉 Owly View 🛡️</div><div class="vv-badges"><div class="vv-badge badge-battery">🔋 85%</div><div class="vv-badge badge-signal">● 연결 양호</div><div class="vv-badge badge-alarm">🔔 알람</div></div></div>
+        <div class="vv-header"><div class="vv-title">🦉 Owly View 🛡️</div><div class="vv-badges"><div class="vv-badge badge-battery">🔋 85%</div><div class="vv-badge badge-signal">● 양호</div></div></div>
+        <div style="display:flex;justify-content:flex-end;gap:3px;margin-bottom:8px;"><div class="vv-badge badge-sounds">🌬️ 백색소음</div><div class="vv-badge badge-alarm">🔔 알람</div></div>
         <div class="panels-row">
           <div class="ai-panel"><div class="panel-head">🧠 AI 스마트 감지</div><div class="panel-row"><span class="panel-label">👁️ 수면 안전</span><span class="panel-val val-ok">🟢 트래킹 중</span></div><div class="panel-row"><span class="panel-label">🎙️ 소리 분석</span><span class="panel-val val-normal">💤 조용함</span></div></div>
           <div class="env-panel"><div class="panel-head">🌡️ 환경 센서</div><div class="panel-row"><span class="panel-label">🔥 방 온도</span><span class="panel-val val-normal">24.5°C</span></div><div class="panel-row"><span class="panel-label">💧 방 습도</span><span class="panel-val val-normal">52%</span></div><div class="env-blur">🌡️ 센서<br>연결 필요</div></div>
@@ -1024,11 +1076,11 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
           <div class="tab"><div class="tab-icon">⚙️</div><span>둥지 설정</span><div class="tab-badge"></div></div>
         </div>
       </div>
-      <div class="phone-caption">마법 거울 탭 (기본 화면)</div>
+      <div class="phone-caption">마법 거울 탭 (헤더에 🌬️ 백색소음 버튼 추가됨)</div>
     </div>
     <div class="phone-block">
       <div class="block-label"><div class="step-dot">B</div> 가족 노크 시 — 방장 화면</div>
-      <div class="phone" style="background:#2e1005;min-height:520px;overflow:hidden;position:relative;">
+      <div class="phone" style="background:#2e1005;min-height:540px;overflow:hidden;position:relative;">
         <div class="notch"></div>
         <div class="bg-blur">
           <div class="vv-header"><div class="vv-title">🦉 Owly View 🛡️</div><div class="vv-badges"><div class="vv-badge badge-battery">🔋 85%</div></div></div>
@@ -1052,7 +1104,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
   </div>
   <div class="desc-grid">
     <div class="desc-card"><div class="dc-title"><div class="step-dot">1</div> AI 스마트 감지 패널</div><div class="dc-body">수면 안전(얼굴 감지)과 소리 분석(울음 감지) 상태를 실시간으로 보여줘요. 이상 감지 시 해당 항목이 빨간색으로 바뀌어요.</div><div class="dc-tip"><div class="tip-dot"></div>설정에서 각 감지 기능을 켜고 끌 수 있어요</div></div>
-    <div class="desc-card"><div class="dc-title"><div class="step-dot">2</div> 환경 센서 패널</div><div class="dc-body">별도의 블루투스 온습도 센서를 연결하면 방 온도와 습도를 실시간으로 확인할 수 있어요. 센서가 없으면 패널이 흐릿하게 표시돼요.</div></div>
+    <div class="desc-card highlight"><div class="dc-title"><div class="step-dot">2</div> 🌬️ 백색소음 버튼 <span style="color:var(--amber);font-size:10px;">NEW</span></div><div class="dc-body">헤더 우상단에 <strong>🌬️ 백색소음</strong> 버튼이 있어요. 누르면 자장가·백색소음 모달이 슬라이드 업으로 열리고, 허브폰 스피커에서 음악이 재생돼요. 자세한 사용법은 <strong>11 · 자장가 &amp; 백색소음</strong> 페이지에 있어요.</div><div class="dc-tip"><div class="tip-dot"></div>영상 연결 전에는 "영상 먼저 시작해주세요" 안내가 떠요</div><div class="dc-tip"><div class="tip-dot"></div>재생 중이면 버튼이 주황색으로 하이라이트돼요</div></div>
     <div class="desc-card"><div class="dc-title"><div class="step-dot">3</div> 실시간 영상 (마법 거울)</div><div class="dc-body">허브폰 카메라 영상이 실시간으로 표시돼요. 얼굴이 감지되지 않으면 영상 테두리가 빨간색으로 변하고 알람이 울려요.</div><div class="dc-tip"><div class="tip-dot"></div>폰을 가로로 돌리면 영상이 더 크게 보여요</div><div class="dc-tip"><div class="tip-dot"></div>핀치(두 손가락)로 확대/축소도 가능해요</div></div>
     <div class="desc-card highlight"><div class="dc-title"><div class="step-dot">4</div> 가족 입장 승인 배너</div><div class="dc-body">다른 가족이 코드를 입력해 노크하면 방장 화면 상단에 배너가 슬라이드로 내려와요. 이름을 확인하고 <strong>입장 허용</strong> 또는 <strong>거절</strong>을 선택하면 돼요.</div><div class="dc-tip"><div class="tip-dot"></div>배너는 방장만 볼 수 있어요</div><div class="dc-tip"><div class="tip-dot"></div>설정 탭에 빨간 점이 생겨 요청이 있다는 걸 알려줘요</div></div>
   </div>
@@ -1062,7 +1114,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
       <div class="tab-item active-tab"><div class="tab-emoji">📷</div><div class="tab-name">마법 거울</div><div class="tab-desc-text">라이브 영상 + AI 상태</div></div>
       <div class="tab-item"><div class="tab-emoji">📋</div><div class="tab-name">감지 기록</div><div class="tab-desc-text">24시간 이벤트 타임라인</div></div>
       <div class="tab-item"><div class="tab-emoji">🌲</div><div class="tab-name">숲속 톡</div><div class="tab-desc-text">가족·유저 커뮤니티</div></div>
-      <div class="tab-item"><div class="tab-emoji">🎁</div><div class="tab-name">육아 상자</div><div class="tab-desc-text">수유·수면·약·성장 기록</div></div>
+      <div class="tab-item"><div class="tab-emoji">🎁</div><div class="tab-name">육아 상자</div><div class="tab-desc-text">수유·수면·기저귀·건강·PDF</div></div>
       <div class="tab-item"><div class="tab-emoji">⚙️</div><div class="tab-name">둥지 설정</div><div class="tab-desc-text">AI·알림·가족 관리</div></div>
     </div>
   </div>
@@ -1074,7 +1126,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 <div class="page-divider"></div>
 
 <!-- ══════════════════════════════════════════════════════════
-     06 · AI 감지 알림
+     06 · AI 감지 알림 (원본 유지)
 ════════════════════════════════════════════════════════════ -->
 <section id="page06" class="manual-section">
 <div class="pg-header">
@@ -1138,7 +1190,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
     <div class="desc-card"><div class="dc-title"><div class="step-dot">3</div> 확인했어요 버튼</div><div class="dc-body">눌러서 알림을 종료해요. 확인 후 3분간 같은 알림이 반복되지 않아요 ("3분간 알림 요정 쉬기" 표시).</div></div>
     <div class="desc-card"><div class="dc-title"><div class="step-dot">4</div> 세로 vs 가로 레이아웃</div><div class="dc-body">뷰어폰 방향에 따라 레이아웃이 자동으로 바뀌어요. 세로면 위에서 아래로, 가로면 종·상태카드·버튼이 한 줄로 배치돼요.</div></div>
   </div>
-  <div class="tip-box"><strong>💡 알림을 받으려면</strong>&nbsp; 뷰어폰의 오울리뷰 알림이 허용되어 있어야 해요. 앱이 백그라운드 상태여도 전체 화면 알림이 울려요. 알림이 안 온다면 스마트폰 설정 → 앱 → Owly View → 알림에서 허용해 주세요.</div>
+  <div class="tip-box"><strong>💡 알림을 받으려면</strong>&nbsp; 뷰어폰의 오울리뷰 알림이 허용되어 있어야 해요. 앱이 백그라운드 상태여도 전체 화면 알림이 울려요. 알림이 안 온다면 스마트폰 설정 → 앱 → Owly View → 알림에서 허용해 주세요.<br><br><strong>🎵 자장가 재생 중에는?</strong>&nbsp; 음악 재생 중 울음 감지는 자동으로 일시정지돼요 (마이크가 자기 음악을 잡지 않도록). 얼굴 감지·온습도 알림은 계속 정상 작동해요.</div>
 </div>
 <div class="pg-footer">Owly View 사용 설명서 · 06 / AI 감지 알림 &nbsp;|&nbsp; ← 05 · 마법 거울 &nbsp;&nbsp; 07 · 감지 기록 →</div>
 <div class="section-nav"><a href="#toc" class="nav-btn">↑ 목차로</a></div>
@@ -1146,7 +1198,7 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 <div class="page-divider"></div>
 
 <!-- ══════════════════════════════════════════════════════════
-     07 · 감지 기록
+     07 · 감지 기록 (원본 유지)
 ════════════════════════════════════════════════════════════ -->
 <section id="page07" class="manual-section">
 <div class="pg-header">
@@ -1205,157 +1257,220 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
 <div class="page-divider"></div>
 
 <!-- ══════════════════════════════════════════════════════════
-     08 · 육아 상자
+     08 · 육아 상자 (v18.1 — 4 카드 + 타임라인 + PDF 버튼)
 ════════════════════════════════════════════════════════════ -->
 <section id="page08" class="manual-section">
 <div class="pg-header">
   <div class="logo">🦉 <span>OWLY</span> VIEW</div>
   <div class="badge-pill">08 · 육아 상자</div>
 </div>
-<div class="wrap" style="max-width:920px;">
-  <h1 class="hero-title"><span>육아 상자</span>에서 아기 기록을 한 곳에 모아요</h1>
-  <p class="hero-sub">하단 탭의 🎁 아이콘을 누르면 육아 상자가 열려요. 수유·수면·약·성장 기록과 운세 보기까지 5가지 기능이 있어요.</p>
+<div class="wrap" style="max-width:940px;">
+  <h1 class="hero-title"><span>육아 상자</span> 메인 — 한눈에 보는 오늘의 아기 일기 <span style="color:var(--amber);font-size:14px;">UPDATE</span></h1>
+  <p class="hero-sub">v18.1에서 카드 구성이 바뀌었어요. 수유·수면·기저귀·건강 <strong>4 카드</strong>와 상단 한 줄 요약, 오늘 기록 타임라인, 그리고 <strong>소아과용 PDF 만들기</strong> 큰 버튼이 메인에 있어요.</p>
   <div class="layout">
     <div>
-      <div class="phone" style="background:#1a0902;min-height:620px;">
+      <div class="phone" style="background:#2e1005;min-height:600px;">
         <div class="notch"></div>
-        <div class="mb-header"><div class="mb-header-icon">🎁</div><div class="mb-header-title">육아 상자</div><div class="mb-header-sub">오울리가 도와주는 육아 도구</div><div class="mb-header-baby">🦉 지서연 · 3개월</div></div>
-        <div class="overview-card">
-          <div class="ov-label">📊 오늘의 우리 아기</div>
-          <div class="donut-area">
-            <svg width="80" height="80" viewBox="0 0 80 80">
-              <circle cx="40" cy="40" r="30" fill="none" stroke="rgba(180,83,9,0.15)" stroke-width="10"/>
-              <circle cx="40" cy="40" r="30" fill="none" stroke="#6366f1" stroke-width="10" stroke-dasharray="94 94" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 40 40)"/>
-              <circle cx="40" cy="10" r="4" fill="#fbbf24"/>
-              <circle cx="62" cy="55" r="4" fill="#fbbf24"/>
-              <text x="18" y="58" font-size="8" fill="#34d399" text-anchor="middle">★</text>
-              <text x="40" y="37" text-anchor="middle" font-size="10" fill="#fde68a">🦉</text>
-              <text x="40" y="52" text-anchor="middle" font-size="9" font-weight="700" fill="#fde68a">6h</text>
-            </svg>
-          </div>
-          <div class="ov-stats">
-            <div class="ov-stat"><span class="ov-stat-label" style="color:#818cf8;">수면</span><span class="ov-stat-val">6h</span></div>
-            <div class="ov-stat"><span class="ov-stat-label" style="color:#f97316;">수유</span><span class="ov-stat-val">3회</span></div>
-            <div class="ov-stat"><span class="ov-stat-label" style="color:#34d399;">약</span><span class="ov-stat-val">1회</span></div>
-          </div>
+        <div class="mb-header">
+          <div class="mb-header-icon">🎁</div>
+          <div class="mb-header-title">육아 상자</div>
+          <div class="mb-header-sub">오늘도 잘 자라고 있어요</div>
+          <div class="mb-header-baby">👶 아기 · 생후 4개월 12일</div>
         </div>
-        <div class="feat-card fc-wizard"><div class="fc-left"><div class="fc-emoji">🧙‍♂️</div><div><div class="fc-title">운세 보기</div><div class="fc-sub">오늘의 운세 + 행운 번호</div></div></div><div class="fc-arrow">›</div></div>
-        <div class="feat-card fc-bottle"><div class="fc-left"><div class="fc-emoji">🍼</div><div><div class="fc-title">수유 기록</div><div class="fc-sub">마지막 수유: 2시간 전</div></div></div><div class="fc-arrow">›</div></div>
-        <div class="feat-card fc-sleep"><div class="fc-left"><div class="fc-emoji">🌙</div><div><div class="fc-title">수면 기록</div><div class="fc-sub" style="color:#818cf8;">😴 자는 중 (1시간 전)</div></div></div><div class="fc-arrow">›</div></div>
-        <div class="feat-card fc-medicine"><div class="fc-left"><div class="fc-emoji">💊</div><div><div class="fc-title">약 알림</div><div class="fc-sub">복용 중인 약 2개</div></div></div><div class="fc-arrow">›</div></div>
-        <div class="feat-card fc-growth"><div class="fc-left"><div class="fc-emoji">🌟</div><div><div class="fc-title">성장 기록</div><div class="fc-sub">3개월 · 3 발자국 / 50</div></div></div><div class="fc-arrow">›</div></div>
-        <div class="data-btn"><div class="data-btn-label">⚙️ 데이터 관리</div><div class="data-btn-arr">∨</div></div>
+        <div class="top-strip">
+          <div class="ts-item"><span class="ts-label">마지막 수유</span><span class="ts-val">1시간 전</span></div>
+          <div class="ts-item"><span class="ts-label">마지막 기저귀</span><span class="ts-val">2시간 전</span></div>
+          <div class="ts-item"><span class="ts-label">다음 약</span><span class="ts-val">06.15</span></div>
+        </div>
+        <div class="timeline-card">
+          <div class="tl-head"><div class="tl-title">📋 오늘 기록</div><div class="tl-more">전체 →</div></div>
+          <div class="tl-row"><span class="tl-time">14:30</span><span class="tl-event">🍼 좌 12분</span></div>
+          <div class="tl-row"><span class="tl-time">13:00</span><span class="tl-event">💩 응아 (노란색)<span class="tl-memo">평소보다 무름</span></span></div>
+          <div class="tl-row"><span class="tl-time">12:30</span><span class="tl-event">🌙 잠듦</span></div>
+          <div class="tl-row"><span class="tl-time">11:45</span><span class="tl-event">🍼 분유 120ml</span></div>
+          <div class="tl-row"><span class="tl-time">10:00</span><span class="tl-event">💧 쉬</span></div>
+        </div>
+        <div class="feat-card fc-bottle">
+          <div class="fc-left"><span class="fc-emoji">🍼</span><div><div class="fc-title">수유</div><div class="fc-sub">유축 · 이유식 · 간격 알림</div></div></div>
+          <div class="fc-arrow">›</div>
+        </div>
+        <div class="feat-card fc-sleep">
+          <div class="fc-left"><span class="fc-emoji">🌙</span><div><div class="fc-title">수면</div><div class="fc-sub">잠듦·깸 · 도넛 차트</div></div></div>
+          <div class="fc-arrow">›</div>
+        </div>
+        <div class="feat-card fc-diaper">
+          <div class="fc-left"><span class="fc-emoji">💩</span><div><div class="fc-title">기저귀 <span style="color:#fbbf24;font-size:7px;">NEW</span></div><div class="fc-sub">응아 색·굳기 · 쉬 · 통계</div></div></div>
+          <div class="fc-arrow">›</div>
+        </div>
+        <div class="feat-card fc-health">
+          <div class="fc-left"><span class="fc-emoji">❤️</span><div><div class="fc-title">건강</div><div class="fc-sub">체온 · 약 · 키몸무게 · 마일스톤</div></div></div>
+          <div class="fc-arrow">›</div>
+        </div>
+        <div class="pdf-big-btn">
+          <div class="pdf-big-title">📤 소아과용 PDF 만들기</div>
+          <div class="pdf-big-sub">진료 시 의사에게 보여줄 자료</div>
+        </div>
       </div>
-      <div class="phone-caption">육아 상자 메인 화면</div>
+      <div class="phone-caption">육아 상자 메인 (v18.1 새 구조)</div>
     </div>
     <div class="ann-list">
-      <div class="ann-item"><div class="ann-badge">A</div><div><div class="ann-title">아기 이름 &amp; 개월수</div><div class="ann-desc">처음 육아 상자를 열면 아기 이름과 생일을 입력해요. 이후 헤더에 아기 이름과 현재 개월수가 자동으로 표시돼요.</div></div></div>
-      <div class="ann-item"><div class="ann-badge">B</div><div><div class="ann-title">📊 오늘의 우리 아기 — 통합 도넛</div><div class="ann-desc">오늘 기록된 수면·수유·약 복용을 도넛 그래프 하나로 한눈에 보여줘요. 수면은 호(arc), 수유는 점, 약은 별로 표시돼요. 탭하면 상세 보기로 이동해요.</div><div class="dc-tip"><div class="tip-dot"></div>기록이 없으면 부엉이 빈 화면이 표시돼요</div></div></div>
-      <div class="ann-item"><div class="ann-badge">C</div><div><div class="ann-title">5개 기능 카드</div><div class="ann-desc">카드를 탭하면 해당 기능 화면으로 이동해요. 각 카드에 최근 상태가 실시간으로 표시돼요.</div>
-        <div class="card-grid">
-          <div class="card-item"><div class="card-icon">🧙‍♂️</div><div><div class="card-name">운세 보기</div><div class="card-desc">타로카드 스타일 오늘의 운세</div></div></div>
-          <div class="card-item"><div class="card-icon">🍼</div><div><div class="card-name">수유 기록</div><div class="card-desc">마지막 수유 시간 표시</div></div></div>
-          <div class="card-item"><div class="card-icon">🌙</div><div><div class="card-name">수면 기록</div><div class="card-desc">진행 중이면 "자는 중" 표시</div></div></div>
-          <div class="card-item"><div class="card-icon">💊</div><div><div class="card-name">약 알림</div><div class="card-desc">복용 중인 약 개수 표시</div></div></div>
-          <div class="card-item"><div class="card-icon">🌟</div><div><div class="card-name">성장 기록</div><div class="card-desc">개월수 · 발달 발자국 수</div></div></div>
-        </div>
-      </div></div>
-      <div class="ann-item"><div class="ann-badge">D</div><div><div class="ann-title">⚙️ 데이터 관리</div><div class="ann-desc">데이터 관리 버튼을 탭하면 아기 정보 수정·백업·복원·전체 초기화를 할 수 있어요. 아기 이름·생일·성별을 입력해두면 개월수 자동 계산, 발달 발자국, 성장 기록이 훨씬 유용해져요.</div><div class="dc-tip"><div class="tip-dot"></div>앱 삭제 전 꼭 백업해 두세요 — 삭제하면 기록이 사라져요</div></div></div>
-      <div class="tip-box"><strong>💾 데이터 보관</strong>&nbsp; 수유·수면·성장 기록은 이 기기에만 저장돼요. 기기를 바꾸거나 앱을 삭제하면 사라지니 데이터 관리 → 백업으로 미리 저장해 두세요.</div>
+      <div class="ann-item"><div class="ann-badge">A</div><div><div class="ann-title">🎁 상단 헤더</div><div class="ann-desc">아기 이름과 생후 일수가 표시돼요. 생후 일수는 자동으로 계산돼요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">B</div><div><div class="ann-title">한 줄 요약 띠 <span style="color:var(--amber);font-size:10px;">NEW</span></div><div class="ann-desc">마지막 수유·마지막 기저귀·다음 약 일정을 한 줄로 모아 보여줘요. 육아 상자 들어가자마자 "지금 뭐가 급한지" 즉시 파악할 수 있어요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">C</div><div><div class="ann-title">📋 오늘 기록 타임라인 <span style="color:var(--amber);font-size:10px;">NEW</span></div><div class="ann-desc">오늘 일어난 모든 이벤트가 시간 순서대로 한 곳에 모여요 (수유·기저귀·수면·약 등). <strong>이벤트를 길게 누르면 메모 한 줄을 추가</strong>할 수 있어요 — 예: "평소보다 무름". 이 메모는 소아과 PDF에도 함께 출력돼요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">D</div><div><div class="ann-title">🍼 수유 카드</div><div class="ann-desc">모유·분유·유축·이유식을 모두 기록해요. 모유는 마지막 측을 기억해서 다음 차례를 자동 추천해요. 수유 간격이 너무 벌어지면 알림도 줄 수 있어요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">E</div><div><div class="ann-title">🌙 수면 카드</div><div class="ann-desc">잠듦·깸 시각을 기록하면 하루 수면 시간이 도넛 차트로 시각화돼요. 낮잠·밤잠 비율도 한눈에 보여요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">F</div><div><div class="ann-title">💩 기저귀 카드 <span style="color:var(--amber);font-size:10px;">NEW</span></div><div class="ann-desc">응아의 <strong>색(노란/초록/갈색/검정/빨강/흰색)</strong>과 굳기를 한 번에 입력할 수 있어요. 쉬도 따로 기록되고, 일자별 통계가 자동으로 정리돼요. 소아과에서 가장 자주 물어보는 데이터예요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">G</div><div><div class="ann-title">❤️ 건강 카드</div><div class="ann-desc">체온, 복약, 예방접종, 키·몸무게 측정, 발달 마일스톤을 한 카드에 통합했어요. <strong>약 카드는 건강 카드 안으로 흡수</strong>됐어요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">H</div><div><div class="ann-title">📤 소아과용 PDF 만들기 (큰 보라색 버튼) <span style="color:var(--amber);font-size:10px;">NEW</span></div><div class="ann-desc">최근 1주일의 응아·수유·수면·체온·약·성장 데이터를 PDF 한 장으로 정리해서 소아과 진료 시 의사에게 보여줄 수 있어요. 의사가 5초 안에 파악할 수 있게 디자인됐어요.</div></div></div>
+      <div class="tip-box"><strong>💡 v17과 뭐가 달라졌어요?</strong><br>• <strong>🔮 운세 보기</strong>는 메인 카드에서 빠지고 별도 메뉴로 옮겼어요.<br>• <strong>💊 약</strong> 카드는 ❤️ 건강 카드 안으로 통합됐어요.<br>• <strong>💩 기저귀</strong>가 독립 카드로 새로 생겼어요.<br>• 상단에 <strong>한 줄 요약 띠</strong>와 <strong>오늘 기록 타임라인</strong>이 추가됐어요.<br>• 메인 하단에 <strong>소아과용 PDF 버튼</strong>이 큼직하게 자리 잡았어요.</div>
     </div>
   </div>
 </div>
-<div class="pg-footer">Owly View 사용 설명서 · 08 / 육아 상자 &nbsp;|&nbsp; ← 07 · 감지 기록 &nbsp;&nbsp; 09 · 기능 상세 →</div>
+<div class="pg-footer">Owly View 사용 설명서 · 08 / 육아 상자 메인 &nbsp;|&nbsp; ← 07 · 감지 기록 &nbsp;&nbsp; 09 · 기능 상세 →</div>
 <div class="section-nav"><a href="#toc" class="nav-btn">↑ 목차로</a></div>
 </section>
 <div class="page-divider"></div>
 
 <!-- ══════════════════════════════════════════════════════════
-     09 · 육아 상자 기능 상세
+     09 · 육아 상자 기능 상세 (v18.1 — 4 카드 상세)
 ════════════════════════════════════════════════════════════ -->
 <section id="page09" class="manual-section">
 <div class="pg-header">
   <div class="logo">🦉 <span>OWLY</span> VIEW</div>
-  <div class="badge-pill">09 · 육아 상자 기능 상세</div>
+  <div class="badge-pill">09 · 기능 상세</div>
 </div>
-<div class="wrap" style="max-width:940px;">
-  <h1 class="hero-title">육아 상자 <span>4가지 기록 기능</span>을 알아봐요</h1>
-  <p class="hero-sub">각 카드를 탭하면 해당 기능 화면으로 이동해요. 뒤로 가기 버튼으로 언제든 메인으로 돌아올 수 있어요.</p>
+<div class="wrap" style="max-width:960px;">
+  <h1 class="hero-title"><span>4 카드</span>의 안쪽을 들여다봐요</h1>
+  <p class="hero-sub">각 카드를 탭하면 전용 화면이 열려요. 입력 → 기록 누적 → 통계가 자동으로 정리되는 구조예요.</p>
   <div class="feat-grid">
+    <!-- 🍼 수유 -->
     <div class="feat-col">
-      <div class="feat-label">🍼 수유 기록</div>
-      <div class="phone" style="min-height:340px;width:100%;background:#1a0902;">
+      <div class="feat-label">🍼 수유 카드</div>
+      <div class="phone" style="background:#2e1005;min-height:480px;">
         <div class="notch"></div>
-        <div class="feat-header"><div class="feat-title-ui">🍼 수유 기록</div><div class="back-ui">← 뒤로</div></div>
-        <div class="ui-card" style="text-align:center;"><div class="ui-label">마지막 수유</div><div class="ui-val">2시간 전</div><div class="ui-sub">다음 가슴: 우측</div></div>
-        <div class="ui-btn-row"><div class="ui-btn btn-amber" style="flex:1;">🤱 모유 좌</div><div class="ui-btn btn-amber" style="flex:1;">🤱 모유 우</div></div>
-        <div class="ui-btn btn-primary">🍼 분유 기록</div>
-        <div class="ui-card"><div class="ui-label">오늘의 수유 (3회)</div><div class="log-row"><span class="log-t">오전 7:20</span><span class="log-v">모유 좌 · 12분</span></div><div class="log-row"><span class="log-t">오전 10:45</span><span class="log-v">분유 · 120ml</span></div><div class="log-row"><span class="log-t">오후 1:30</span><span class="log-v">모유 우 · 10분</span></div></div>
+        <div class="feat-header"><div class="feat-title-ui">🍼 수유 기록</div><div class="back-ui">‹ 뒤로</div></div>
+        <div class="ui-card"><div class="ui-label">⏱ 마지막 수유</div><div class="ui-val">1시간 전 · 좌 12분</div><div class="ui-sub" style="color:#fb923c;margin-top:3px;">→ 다음 추천: 우측</div></div>
+        <div class="ui-btn-row"><div class="ui-btn btn-amber" style="margin:0;">🤱 좌측</div><div class="ui-btn btn-primary" style="margin:0;">🤱 우측 ⭐</div></div>
+        <div class="ui-btn-row"><div class="ui-btn btn-teal" style="margin:0;">🍼 분유</div><div class="ui-btn btn-teal" style="margin:0;">💧 유축</div></div>
+        <div class="ui-btn btn-coral">🥄 이유식 (생후 6개월~)</div>
+        <div class="ui-card">
+          <div class="ui-label" style="margin-bottom:5px;">📊 오늘의 기록</div>
+          <div class="log-row"><span class="log-t">14:30 좌 12분</span><span class="log-v">활성</span></div>
+          <div class="log-row"><span class="log-t">11:45 분유 120ml</span><span class="log-v">완료</span></div>
+          <div class="log-row"><span class="log-t">09:10 우 14분</span><span class="log-v">완료</span></div>
+          <div class="log-row" style="border:none;"><span class="log-t">06:30 좌 10분</span><span class="log-v">완료</span></div>
+        </div>
       </div>
-      <div class="phone-caption">모유(좌/우) · 분유 기록</div>
+      <div class="phone-caption">수유 — 모유·분유·유축·이유식 통합</div>
     </div>
+    <!-- 🌙 수면 -->
     <div class="feat-col">
-      <div class="feat-label">🌙 수면 기록</div>
-      <div class="phone" style="min-height:340px;width:100%;background:#1a0902;">
+      <div class="feat-label">🌙 수면 카드</div>
+      <div class="phone" style="background:#2e1005;min-height:480px;">
         <div class="notch"></div>
-        <div class="feat-header"><div class="feat-title-ui">🌙 수면 기록</div><div class="back-ui">← 뒤로</div></div>
-        <div class="sleep-status"><div class="sleep-badge">😴 자고 있어요</div></div>
+        <div class="feat-header"><div class="feat-title-ui">🌙 수면 기록</div><div class="back-ui">‹ 뒤로</div></div>
+        <div class="sleep-status"><div class="sleep-badge">💤 현재: 자는 중 (1h 24m)</div></div>
         <div class="donut-mini">
-          <svg width="80" height="80" viewBox="0 0 80 80">
-            <circle cx="40" cy="40" r="28" fill="none" stroke="rgba(180,83,9,0.15)" stroke-width="10"/>
-            <circle cx="40" cy="40" r="28" fill="none" stroke="#6366f1" stroke-width="10" stroke-dasharray="88 88" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 40 40)"/>
-            <text x="40" y="36" text-anchor="middle" font-size="10" fill="#fde68a">🌙</text>
-            <text x="40" y="50" text-anchor="middle" font-size="10" font-weight="700" fill="#fde68a">6h30m</text>
+          <svg width="100" height="100" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="36" fill="none" stroke="#5c2e0e" stroke-width="14" stroke-dasharray="50 60 50 26" stroke-dashoffset="0"/>
+            <circle cx="50" cy="50" r="36" fill="none" stroke="#818cf8" stroke-width="14" stroke-dasharray="50 60 50 26" stroke-dashoffset="-60"/>
+            <text x="50" y="48" text-anchor="middle" font-size="9" fill="#fde68a" font-weight="700">오늘</text>
+            <text x="50" y="60" text-anchor="middle" font-size="13" fill="#fbbf24" font-weight="700">9h 32m</text>
           </svg>
         </div>
-        <div class="ui-btn btn-primary">🌅 지금 깼어요</div>
-        <div class="ui-card"><div class="ui-label">오늘의 수면</div><div class="log-row"><span class="log-t">오전 1:00 – 6:30</span><span class="log-v">밤잠 5h30m</span></div><div class="log-row"><span class="log-t">오후 1:20 –</span><span class="log-v">낮잠 진행중</span></div></div>
-      </div>
-      <div class="phone-caption">수면 시계 도넛 + 밤잠/낮잠</div>
-    </div>
-    <div class="feat-col">
-      <div class="feat-label">💊 약 알림</div>
-      <div class="phone" style="min-height:340px;width:100%;background:#1a0902;">
-        <div class="notch"></div>
-        <div class="feat-header"><div class="feat-title-ui">💊 약 알림</div><div class="back-ui">← 뒤로</div></div>
-        <div class="med-item"><div class="med-name">타이레놀 시럽</div><div class="med-time">🔔 오전 8:00 · 오후 2:00 · 오후 8:00</div></div>
-        <div class="med-item"><div class="med-name">유산균</div><div class="med-time">🔔 오전 9:00</div></div>
-        <div class="ui-btn btn-teal">+ 새 약 추가</div>
-        <div class="ui-card"><div class="ui-label">오늘 복용 기록</div><div class="log-row"><span class="log-t">오전 8:02</span><span class="log-v">타이레놀 시럽 ✓</span></div><div class="log-row"><span class="log-t">오전 9:10</span><span class="log-v">유산균 ✓</span></div></div>
-      </div>
-      <div class="phone-caption">약 등록 → 시간 알림 수신</div>
-    </div>
-    <div class="feat-col">
-      <div class="feat-label">🌟 성장 기록</div>
-      <div class="phone" style="min-height:340px;width:100%;background:#1a0902;">
-        <div class="notch"></div>
-        <div class="feat-header"><div class="feat-title-ui">🌟 성장 기록</div><div class="back-ui">← 뒤로</div></div>
-        <div class="ui-card" style="text-align:center;"><div style="font-size:10px;font-weight:700;color:#fbbf24;">3개월의 마법</div><div style="font-size:7.5px;color:rgba(251,191,36,0.5);margin-top:2px;">발자국 3 / 50</div><div class="progress-bar" style="margin-top:6px;"><div class="progress-fill" style="width:6%;"></div></div></div>
-        <div class="milestone-section">
-          <div class="ms-title">이번 달 발달 발자국</div>
-          <div class="ms-item"><div class="ms-check ms-done">✓</div><span>소리 나는 방향으로 고개 돌리기</span></div>
-          <div class="ms-item"><div class="ms-check ms-done">✓</div><span>엎드려 고개 들기</span></div>
-          <div class="ms-item"><div class="ms-check ms-todo"></div><span>소리 내어 웃기</span></div>
-          <div class="ms-item"><div class="ms-check ms-todo"></div><span>눈 맞추며 미소 짓기</span></div>
+        <div class="ui-btn-row"><div class="ui-btn btn-primary" style="margin:0;">🌙 잠들었어요</div><div class="ui-btn btn-amber" style="margin:0;">☀️ 깨어났어요</div></div>
+        <div class="ui-card">
+          <div class="ui-label" style="margin-bottom:5px;">오늘 수면 구간</div>
+          <div class="log-row"><span class="log-t">02:10 ~ 06:30</span><span class="log-v">4h 20m</span></div>
+          <div class="log-row"><span class="log-t">10:30 ~ 12:15</span><span class="log-v">1h 45m</span></div>
+          <div class="log-row" style="border:none;"><span class="log-t">13:00 ~ 현재</span><span class="log-v" style="color:#a5b4fc;">1h 24m</span></div>
         </div>
       </div>
-      <div class="phone-caption">개월별 발달 발자국 체크</div>
+      <div class="phone-caption">수면 — 도넛 차트로 한눈에</div>
+    </div>
+    <!-- 💩 기저귀 NEW -->
+    <div class="feat-col">
+      <div class="feat-label">💩 기저귀 카드 <span style="color:var(--amber);font-size:11px;">NEW</span></div>
+      <div class="phone" style="background:#2e1005;min-height:520px;">
+        <div class="notch"></div>
+        <div class="feat-header"><div class="feat-title-ui">💩 기저귀</div><div class="back-ui">‹ 뒤로</div></div>
+        <div class="ui-card"><div class="ui-label">마지막 기록</div><div class="ui-val">2시간 전</div><div class="ui-sub">노란색 · 무름</div></div>
+        <div style="font-size:7.5px;color:#fbbf24;font-weight:700;margin:6px 0 4px;">응아 색</div>
+        <div class="btn-color-row">
+          <div class="poop-color-btn pc-yellow">노란</div>
+          <div class="poop-color-btn pc-green">초록</div>
+          <div class="poop-color-btn pc-brown">갈색</div>
+        </div>
+        <div class="btn-color-row">
+          <div class="poop-color-btn pc-black">검정 ⚠️</div>
+          <div class="poop-color-btn pc-red">빨강 ⚠️</div>
+          <div class="poop-color-btn pc-white">흰색 ⚠️</div>
+        </div>
+        <div style="font-size:7.5px;color:#fbbf24;font-weight:700;margin:6px 0 4px;">굳기</div>
+        <div class="ui-btn-row"><div class="ui-btn btn-amber" style="margin:0;">💧 무름</div><div class="ui-btn btn-amber" style="margin:0;">🟫 보통</div><div class="ui-btn btn-amber" style="margin:0;">🪨 단단</div></div>
+        <div class="ui-btn btn-teal">💧 쉬만 기록하기</div>
+        <div class="ui-card">
+          <div class="ui-label" style="margin-bottom:5px;">오늘 통계</div>
+          <div class="log-row"><span class="log-t">💩 응아</span><span class="log-v">3회</span></div>
+          <div class="log-row" style="border:none;"><span class="log-t">💧 쉬</span><span class="log-v">8회</span></div>
+        </div>
+      </div>
+      <div class="phone-caption">기저귀 — 색·굳기 한 번에 입력</div>
+    </div>
+    <!-- ❤️ 건강 -->
+    <div class="feat-col">
+      <div class="feat-label">❤️ 건강 카드</div>
+      <div class="phone" style="background:#2e1005;min-height:520px;">
+        <div class="notch"></div>
+        <div class="feat-header"><div class="feat-title-ui">❤️ 건강 관리</div><div class="back-ui">‹ 뒤로</div></div>
+        <div class="ui-card"><div class="ui-label">🌡️ 최근 체온</div><div class="ui-val" style="color:#34d399;">36.8°C</div><div class="ui-sub">2시간 전 측정 · 정상</div></div>
+        <div class="ui-btn-row"><div class="ui-btn btn-primary" style="margin:0;">🌡️ 체온 기록</div><div class="ui-btn btn-teal" style="margin:0;">💊 약 먹였어요</div></div>
+        <div class="med-item">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div><div class="med-name">🦠 해열제 (타이레놀)</div><div class="med-time">다음: 오늘 18:00</div></div>
+            <div style="font-size:7.5px;color:#a5b4fc;">4시간 후</div>
+          </div>
+        </div>
+        <div class="ui-btn-row"><div class="ui-btn btn-amber" style="margin:0;">📏 키·몸무게</div><div class="ui-btn btn-coral" style="margin:0;">💉 예방접종</div></div>
+        <div class="milestone-section">
+          <div class="ms-title">🌟 발달 마일스톤 (4개월)</div>
+          <div class="ms-item"><div class="ms-check ms-done">✓</div>목을 가눠요</div>
+          <div class="ms-item"><div class="ms-check ms-done">✓</div>소리 나는 쪽으로 고개를 돌려요</div>
+          <div class="ms-item"><div class="ms-check ms-todo"></div>뒤집기 시도 (6개월 예정)</div>
+          <div class="progress-bar"><div class="progress-fill" style="width:67%;"></div></div>
+        </div>
+      </div>
+      <div class="phone-caption">건강 — 체온·약·측정·마일스톤 통합</div>
     </div>
   </div>
-  <div class="desc-grid">
-    <div class="desc-card"><div class="dc-title">🍼 수유 기록</div><div class="dc-body">모유(좌/우)와 분유를 구분해서 기록해요. 분유는 ml 단위로 양을 입력할 수 있어요. 마지막 수유를 기준으로 다음에 줄 가슴(좌/우)을 자동으로 알려줘요. 오늘·주간·월간 통계도 볼 수 있어요.</div></div>
-    <div class="desc-card"><div class="dc-title">🌙 수면 기록</div><div class="dc-body">"잠들었어요" 버튼을 누르면 수면이 시작되고, "지금 깼어요"를 누르면 종료돼요. 수면 시계 도넛으로 오늘 밤잠과 낮잠 시간을 시각화해요.</div><div class="dc-tip"><div class="tip-dot"></div>진행 중인 수면은 육아 상자 메인 카드에 "자는 중"으로 표시돼요</div></div>
-    <div class="desc-card"><div class="dc-title">💊 약 알림</div><div class="dc-body">약 이름과 복용 시간을 등록하면 정해진 시각에 알림이 와요. 여러 약을 등록할 수 있고, 오늘 복용 여부도 기록할 수 있어요.</div><div class="dc-tip"><div class="tip-dot"></div>알림을 받으려면 뷰어폰의 알림 권한이 허용되어 있어야 해요</div></div>
-    <div class="desc-card"><div class="dc-title">🌟 성장 기록</div><div class="dc-body">개월수에 맞는 발달 발자국 체크리스트예요. 아기 생일을 입력하면 현재 개월의 발달 항목이 자동으로 표시돼요. 총 50개 발자국이 있어요.</div><div class="dc-tip"><div class="tip-dot"></div>이번 달에 못한 항목이 있어도 괜찮아요 — 다음 달에 이어져요</div></div>
+  <div class="desc-grid" style="margin-top:32px;">
+    <div class="desc-card">
+      <div class="dc-title"><div class="step-dot">1</div> 🍼 수유 — 모유 측 자동 추천</div>
+      <div class="dc-body">마지막에 어느 쪽으로 먹였는지 기억해서, 다음 차례에는 반대쪽을 ⭐ 별표로 강조해줘요. "어느 쪽이었지?" 고민할 필요 없어요. 분유·유축·이유식도 같은 카드에서 한 번에 기록돼요.</div>
+    </div>
+    <div class="desc-card">
+      <div class="dc-title"><div class="step-dot">2</div> 🌙 수면 — 도넛 차트</div>
+      <div class="dc-body">잠듦·깸 두 버튼만 누르면 됩니다. 24시간 도넛 차트가 자동으로 그려지고, 총 수면 시간이 가운데 표시돼요. 낮잠·밤잠 비율도 색으로 구분돼요.</div>
+    </div>
+    <div class="desc-card highlight">
+      <div class="dc-title"><div class="step-dot">3</div> 💩 기저귀 — 색 6가지 + 굳기 3단계 <span style="color:var(--amber);font-size:10px;">NEW</span></div>
+      <div class="dc-body">응아 <strong>색 6가지</strong>(노란/초록/갈색/검정/빨강/흰색)와 <strong>굳기 3단계</strong>(무름/보통/단단)를 버튼 한 번씩 누르면 한 줄 기록 완성. 검정·빨강·흰색은 ⚠️ 표시로 즉시 주의를 끌어줘요 — 이건 소아과에서 가장 먼저 확인하는 데이터예요.</div>
+      <div class="dc-tip"><div class="tip-dot"></div>쉬만 기록할 때는 별도 버튼 한 번이면 끝</div>
+    </div>
+    <div class="desc-card">
+      <div class="dc-title"><div class="step-dot">4</div> ❤️ 건강 — 4가지 통합</div>
+      <div class="dc-body">체온·약 복용·키몸무게 측정·발달 마일스톤을 한 카드에 모았어요. 약은 시간 알림이 자동으로 잡히고, 마일스톤은 개월 수에 맞춰 자동 표시돼요.</div>
+    </div>
   </div>
+  <div class="tip-box"><strong>💡 모든 기록은 자동으로 PDF에 들어가요</strong>&nbsp; 메인 화면의 📤 소아과용 PDF 만들기 버튼을 누르면 위 4 카드에 쌓인 1주일치 데이터(+ 타임라인의 메모)가 한 장으로 정리돼요. 소아과 진료 직전에 PDF를 만들어서 의사에게 보여주면 진료가 빨라져요.</div>
 </div>
-<div class="pg-footer">Owly View 사용 설명서 · 09 / 육아 상자 기능 상세 &nbsp;|&nbsp; ← 08 · 육아 상자 &nbsp;&nbsp; 10 · 둥지 설정 →</div>
+<div class="pg-footer">Owly View 사용 설명서 · 09 / 기능 상세 &nbsp;|&nbsp; ← 08 · 육아 상자 메인 &nbsp;&nbsp; 10 · 둥지 설정 →</div>
 <div class="section-nav"><a href="#toc" class="nav-btn">↑ 목차로</a></div>
 </section>
 <div class="page-divider"></div>
 
 <!-- ══════════════════════════════════════════════════════════
-     10 · 둥지 설정
+     10 · 둥지 설정 (원본 유지)
 ════════════════════════════════════════════════════════════ -->
 <section id="page10" class="manual-section">
 <div class="pg-header">
@@ -1363,64 +1478,132 @@ body { font-family: 'Gowun Dodum', sans-serif; background: #fdf6ee; color: #2a1a
   <div class="badge-pill">10 · 둥지 설정</div>
 </div>
 <div class="wrap" style="max-width:940px;">
-  <h1 class="hero-title"><span>둥지 설정</span>에서 AI·알림·가족을 관리해요</h1>
-  <p class="hero-sub">하단 탭의 ⚙️ 아이콘을 눌러요. <strong>방장(코드를 처음 입력한 분)만 볼 수 있어요.</strong></p>
-  <div class="phones-row">
-    <div class="phone-block">
-      <div class="block-label">AI 감지 &amp; 환경 센서</div>
-      <div class="phone" style="background:#2e1005;min-height:520px;">
+  <h1 class="hero-title"><span>둥지 설정</span> — AI·알림·가족 관리 한 곳에서</h1>
+  <p class="hero-sub">AI 감지 기능 ON/OFF, 민감도 조절, 환경 임계값, 가족 초대·권한 관리까지. 뷰어폰의 모든 설정이 모여 있는 화면이에요.</p>
+  <div class="layout">
+    <div>
+      <div class="phone" style="background:#2e1005;min-height:600px;">
         <div class="notch"></div>
-        <div class="set-header"><div class="back-btn">←</div><div><div class="set-title">⚙️ 둥지 설정 ✦</div><div class="set-subtitle">🛡️ PURE SENSE ADMIN</div></div></div>
+        <div class="set-header"><div class="back-btn">‹</div><div><div class="set-title">⚙️ 둥지 설정</div><div class="set-subtitle">AI · 알림 · 가족</div></div></div>
         <div class="sec-card">
-          <div class="sec-head"><span class="sec-icon">🧠</span><span class="sec-title">AI 스마트 감지</span></div>
-          <div class="toggle-row"><div><div class="toggle-label">🎙️ 울음 감지</div></div><div class="toggle-knob toggle-on"><div class="toggle-dot"></div></div></div>
-          <div class="slider-row"><div class="slider-head"><span class="slider-label">감지 음량 기준</span><span class="slider-val">70 dB</span></div><div class="slider-track"><div class="slider-fill slider-fill-orange"></div><div class="slider-thumb thumb-orange"></div></div></div>
-          <div class="toggle-row"><div><div class="toggle-label">👁️ 수면 안전 감지</div></div><div class="toggle-knob toggle-off"><div class="toggle-dot"></div></div></div>
-          <div class="slider-row"><div class="slider-head"><span class="slider-label">얼굴 감지 안 될 시 알림 대기</span><span class="slider-val" style="color:rgba(180,83,9,0.4);">15초</span></div><div class="slider-track"><div class="slider-fill slider-fill-amber" style="opacity:0.3;"></div><div class="slider-thumb thumb-amber" style="opacity:0.3;"></div></div></div>
+          <div style="font-size:8px;font-weight:700;color:#fbbf24;letter-spacing:1px;margin-bottom:5px;">🧠 AI 감지</div>
+          <div class="toggle-row"><div><div class="toggle-label">👁️ 수면 안전 감지</div><div class="toggle-sub">얼굴 이탈·뒤척임 알림</div></div><div class="toggle-knob toggle-on"><div class="toggle-dot"></div></div></div>
+          <div class="toggle-row"><div><div class="toggle-label">🎙️ 소리 분석</div><div class="toggle-sub">울음·비명·기침 감지</div></div><div class="toggle-knob toggle-on"><div class="toggle-dot"></div></div></div>
+          <div class="slider-row"><div class="slider-head"><span class="slider-label">😢 울음 민감도</span><span class="slider-val">중간</span></div><div class="slider-track"><div class="slider-fill slider-fill-orange"></div><div class="slider-thumb thumb-orange"></div></div></div>
+          <div class="slider-row"><div class="slider-head"><span class="slider-label">👶 얼굴 놓침 임계</span><span class="slider-val">15초</span></div><div class="slider-track"><div class="slider-fill slider-fill-amber"></div><div class="slider-thumb thumb-amber"></div></div></div>
         </div>
-        <div class="sec-card" style="position:relative;min-height:100px;">
-          <div class="sec-head"><span class="sec-icon">🌡️</span><span class="sec-title">환경 센서 알림 기준</span></div>
-          <div style="font-size:7px;color:rgba(180,83,9,0.7);margin-bottom:3px;">🌡️ 방 온도</div>
-          <div class="env-row"><div class="env-input">18</div><span class="env-tilde">~</span><div class="env-input env-input-red">28</div><span class="env-unit">°C</span></div>
-          <div style="font-size:7px;color:rgba(180,83,9,0.7);margin-bottom:3px;">💧 방 습도</div>
-          <div class="env-row"><div class="env-input" style="color:#93c5fd;">30</div><span class="env-tilde">~</span><div class="env-input env-input-red">70</div><span class="env-unit">%</span></div>
-          <div class="env-blur-overlay">🌡️ 센서 연결 필요<br><span style="font-size:7px;opacity:0.6;">블루투스 센서 연결 후 사용 가능</span></div>
+        <div class="sec-card">
+          <div style="font-size:8px;font-weight:700;color:#fbbf24;letter-spacing:1px;margin-bottom:5px;">🔔 알림</div>
+          <div class="slider-row"><div class="slider-head"><span class="slider-label">🔊 알림 볼륨</span><span class="slider-val">70%</span></div><div class="slider-track"><div class="slider-fill slider-fill-vol"></div><div class="slider-thumb thumb-vol"></div></div></div>
+          <div class="toggle-row"><div class="toggle-label">📳 진동 알림</div><div class="toggle-knob toggle-on"><div class="toggle-dot"></div></div></div>
+          <div style="font-size:7.5px;color:#fde68a;margin:4px 0 3px;">🌡️ 온도 범위</div>
+          <div class="env-row"><div class="env-input env-input-red">18</div><span class="env-tilde">~</span><div class="env-input">26</div><span class="env-unit">°C</span></div>
+          <div style="font-size:7.5px;color:#fde68a;margin:4px 0 3px;">💧 습도 범위</div>
+          <div class="env-row"><div class="env-input">40</div><span class="env-tilde">~</span><div class="env-input">65</div><span class="env-unit">%</span></div>
+        </div>
+        <div class="sec-card" style="position:relative;">
+          <div style="font-size:8px;font-weight:700;color:#fbbf24;letter-spacing:1px;margin-bottom:5px;">👨‍👩‍👧 가족 관리 (방장만)</div>
+          <div class="invite-card">
+            <div style="font-size:7px;color:rgba(180,83,9,0.7);">초대 코드</div>
+            <div class="invite-code">A3F7-K9M2</div>
+            <div class="invite-btns"><div class="inv-btn inv-copy">📋 복사</div><div class="inv-btn inv-share">📤 공유</div></div>
+          </div>
+          <div class="fam-item"><div class="fam-name">🦉 엄마 (나)</div><div class="fam-badge badge-host">방장</div></div>
+          <div class="fam-item"><div class="fam-name">👴 할머니</div><div class="fam-right"><div class="fam-badge badge-member">가족</div><div class="fam-toggle"><div class="fam-toggle-dot"></div></div></div></div>
+          <div class="fam-item"><div class="fam-name">👨 아빠</div><div class="fam-right"><div class="fam-badge badge-member">가족</div><div class="fam-toggle"><div class="fam-toggle-dot"></div></div></div></div>
         </div>
       </div>
-      <div class="phone-caption">AI 감지 · 환경 센서 (스크롤)</div>
+      <div class="phone-caption">둥지 설정 화면 (스크롤 가능)</div>
     </div>
-    <div class="phone-block">
-      <div class="block-label">기기 알림 &amp; 보안·연결</div>
-      <div class="phone" style="background:#2e1005;min-height:520px;">
-        <div class="notch"></div>
-        <div class="set-header"><div class="back-btn">←</div><div><div class="set-title">⚙️ 둥지 설정 ✦</div><div class="set-subtitle">🛡️ PURE SENSE ADMIN</div></div></div>
-        <div class="sec-card">
-          <div class="sec-head"><span class="sec-icon">🔔</span><span class="sec-title">기기 알림 및 소리</span></div>
-          <div class="toggle-row"><div><div class="toggle-label">📱 백그라운드 알림</div><span class="toggle-sub">화면이 꺼져도 알림 수신</span></div><div class="toggle-knob toggle-on"><div class="toggle-dot"></div></div></div>
-          <div class="slider-row" style="margin-top:4px;"><div class="slider-head"><span class="slider-label">🔊 알림 볼륨</span><span class="slider-val">70%</span></div><div class="slider-track"><div class="slider-fill slider-fill-vol"></div><div class="slider-thumb thumb-vol"></div></div></div>
-        </div>
-        <div class="sec-card">
-          <div class="sec-head"><span class="sec-icon">🔒</span><span class="sec-title">보안 및 연결 관리</span></div>
-          <div class="invite-card"><div class="invite-code">접속 코드: A3F7 - K9M2</div><div class="invite-btns"><div class="inv-btn inv-copy">🔗 링크 복사</div><div class="inv-btn inv-share">📤 초대 보내기</div></div></div>
-          <div style="font-size:7px;color:rgba(180,83,9,0.7);margin-bottom:4px;letter-spacing:1px;">가족 명단 (2/2)</div>
-          <div class="fam-item"><div><div class="fam-name">엄마 <span class="fam-badge badge-host">방장</span></div></div><div class="fam-right"><div class="fam-toggle"><div class="fam-toggle-dot"></div></div></div></div>
-          <div class="fam-item"><div><div class="fam-name">할머니 <span class="fam-badge badge-member">멤버</span></div></div><div class="fam-right"><div class="fam-toggle" style="background:rgba(69,26,3,0.8);border:1px dashed rgba(180,83,9,0.4);justify-content:flex-start;"><div class="fam-toggle-dot"></div></div><div style="width:18px;height:18px;border-radius:50%;background:rgba(127,29,29,0.4);border:1px dashed rgba(239,68,68,0.4);display:flex;align-items:center;justify-content:center;font-size:8px;color:#f87171;">✕</div></div></div>
-        </div>
-      </div>
-      <div class="phone-caption">알림 설정 · 가족 관리 (스크롤)</div>
+    <div class="ann-list">
+      <div class="ann-item"><div class="ann-badge">A</div><div><div class="ann-title">🧠 AI 감지 섹션</div><div class="ann-desc">수면 안전 감지(얼굴)·소리 분석(울음) 두 가지를 각각 ON/OFF 할 수 있어요. 토글이 꺼지면 해당 알림이 오지 않아요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">B</div><div><div class="ann-title">민감도 / 임계값 슬라이더</div><div class="ann-desc">울음 민감도(낮음·중간·높음)와 얼굴 놓침 임계 시간(5~60초)을 조절할 수 있어요. 너무 민감하면 오탐이 늘고, 너무 둔감하면 늦게 알릴 수 있어요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">C</div><div><div class="ann-title">🔔 알림 섹션</div><div class="ann-desc">알림 볼륨(0~100%)과 진동을 설정해요. 음소거 모드에서도 알림이 울리도록 시스템 권한이 필요해요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">D</div><div><div class="ann-title">🌡️ 환경 임계값</div><div class="ann-desc">온도·습도의 정상 범위를 설정해요. 범위를 벗어나면 알림이 울려요. (블루투스 센서 연결 시에만 작동)</div></div></div>
+      <div class="ann-item"><div class="ann-badge">E</div><div><div class="ann-title">👨‍👩‍👧 가족 관리 (방장 전용)</div><div class="ann-desc">방장만 보이는 섹션이에요. 초대 코드를 복사·공유하고, 접속한 가족의 권한을 토글로 켜고 끌 수 있어요.</div></div></div>
+      <div class="tip-box"><strong>💡 가족 권한을 끄면?</strong>&nbsp; 해당 가족은 영상을 못 보게 돼요. 다시 켜면 즉시 복구돼요. 방장만 이 기능을 쓸 수 있어요.</div>
     </div>
-  </div>
-  <div class="desc-grid">
-    <div class="desc-card"><div class="dc-title">🧠 AI 스마트 감지</div><div class="dc-body">울음 감지와 수면 안전(얼굴) 감지를 각각 켜고 끌 수 있어요. 울음 감지는 dB 기준을, 수면 감지는 얼굴이 보이지 않을 때 알림까지의 대기 시간(초)을 슬라이더로 조절해요. 위 화면처럼 <strong>수면 안전 감지 스위치를 끄면 얼굴 이탈 알림이 오지 않아요.</strong></div><div class="dc-tip"><div class="tip-dot"></div>알림이 너무 자주 오면 dB 기준을 높이거나 대기 시간을 늘려보세요</div></div>
-    <div class="desc-card"><div class="dc-title">🌡️ 환경 센서 알림 기준</div><div class="dc-body">블루투스 온습도 센서가 연결되어 있을 때만 사용할 수 있어요. 방 온도와 습도의 적정 범위를 설정하면, 범위를 벗어날 때 알림이 와요. 센서가 없으면 흐릿하게 표시돼요.</div></div>
-    <div class="desc-card"><div class="dc-title">🔔 기기 알림 및 소리</div><div class="dc-body">백그라운드 알림을 켜두면 뷰어폰 화면이 꺼져 있어도 울음·얼굴 알림을 받을 수 있어요. 알림 볼륨 슬라이더로 알림음 크기를 조절할 수 있어요.</div></div>
-    <div class="desc-card"><div class="dc-title">🔒 보안 및 연결 관리</div><div class="dc-body">접속 코드를 복사하거나 가족에게 초대 링크를 보낼 수 있어요. 가족 명단에서 각 멤버의 알림 수신 여부를 켜고 끌 수 있고, 멤버 이름(호칭)도 직접 수정할 수 있어요.</div><div class="dc-tip"><div class="tip-dot"></div>입장 대기 중인 가족이 있으면 이 섹션에서도 승인·거절할 수 있어요</div><div class="dc-tip"><div class="tip-dot"></div>설정 탭 아이콘에 빨간 점이 생기면 대기 중인 가족이 있다는 신호예요</div></div>
   </div>
 </div>
-<div class="pg-footer">Owly View 사용 설명서 · 10 / 둥지 설정 &nbsp;|&nbsp; ← 09 · 육아 상자 기능 상세 &nbsp;&nbsp; 🦉 끝</div>
+<div class="pg-footer">Owly View 사용 설명서 · 10 / 둥지 설정 &nbsp;|&nbsp; ← 09 · 기능 상세 &nbsp;&nbsp; 11 · 자장가 &amp; 백색소음 →</div>
 <div class="section-nav"><a href="#toc" class="nav-btn">↑ 목차로</a></div>
 </section>
 <div class="page-divider"></div>
+
+<!-- ══════════════════════════════════════════════════════════
+     11 · 자장가 & 백색소음 (NEW v18)
+════════════════════════════════════════════════════════════ -->
+<section id="page11" class="manual-section">
+<div class="pg-header">
+  <div class="logo">🦉 <span>OWLY</span> VIEW</div>
+  <div class="badge-pill">11 · 자장가 &amp; 백색소음 🆕</div>
+</div>
+<div class="wrap" style="max-width:960px;">
+  <h1 class="hero-title"><span>자장가 &amp; 백색소음</span>으로 아기 잠자리를 만들어요 <span style="color:var(--amber);font-size:14px;">NEW</span></h1>
+  <p class="hero-sub">뷰어폰 헤더의 <strong>🌬️ 백색소음</strong> 버튼을 누르면 자장가·백색소음 모달이 슬라이드 업으로 열리고, <strong>허브폰 스피커에서 음악이 재생</strong>돼요. 뷰어폰은 원격 컨트롤 역할만 해요.</p>
+  <div class="layout">
+    <div>
+      <div class="phone" style="background:transparent;border:none;padding:0;min-height:620px;">
+        <div class="audio-modal">
+          <div class="am-grab"></div>
+          <div class="am-header">
+            <div class="am-title">🌬️ 자장가 &amp; 백색소음</div>
+            <div class="am-close">✕</div>
+          </div>
+          <div class="am-tabs">
+            <div class="am-tab am-tab-on">🎵 자장가</div>
+            <div class="am-tab am-tab-off">🌬️ 백색소음</div>
+          </div>
+          <div style="font-size:7px;color:rgba(180,83,9,0.7);letter-spacing:1px;margin-bottom:5px;">트랙 선택 (3곡)</div>
+          <div class="am-track-grid">
+            <div class="am-track playing"><div class="am-track-emoji">🌙</div><div class="am-track-name">브람스 자장가</div></div>
+            <div class="am-track"><div class="am-track-emoji">✨</div><div class="am-track-name">슈베르트 세레나데</div></div>
+            <div class="am-track"><div class="am-track-emoji">🎻</div><div class="am-track-name">파헨벨 캐논</div></div>
+          </div>
+          <div style="font-size:7px;color:rgba(180,83,9,0.5);letter-spacing:1px;margin:6px 0 4px;">백색소음 (6종) — 탭 전환 시 표시</div>
+          <div class="am-track-grid" style="opacity:0.45;">
+            <div class="am-track"><div class="am-track-emoji">⚪</div><div class="am-track-name">White Noise</div></div>
+            <div class="am-track"><div class="am-track-emoji">🌸</div><div class="am-track-name">Pink Noise</div></div>
+            <div class="am-track"><div class="am-track-emoji">🟤</div><div class="am-track-name">Brown Noise</div></div>
+            <div class="am-track"><div class="am-track-emoji">🌧️</div><div class="am-track-name">Rain</div></div>
+            <div class="am-track"><div class="am-track-emoji">🌊</div><div class="am-track-name">Ocean</div></div>
+            <div class="am-track"><div class="am-track-emoji">💤</div><div class="am-track-name">Deep Sleep</div></div>
+          </div>
+          <div class="am-slider-card">
+            <div class="am-slider-head"><span style="color:rgba(253,230,138,0.6);">🔊 볼륨</span><span style="color:#10b981;font-weight:700;">60%</span></div>
+            <div class="am-slider-track"><div class="am-slider-fill"></div><div class="am-slider-thumb"></div></div>
+          </div>
+          <div style="font-size:7px;color:rgba(180,83,9,0.7);letter-spacing:1px;margin-bottom:4px;">⏰ 타이머</div>
+          <div class="am-timer-row">
+            <div class="am-timer-btn am-timer-off">30분</div>
+            <div class="am-timer-btn am-timer-on">1시간</div>
+            <div class="am-timer-btn am-timer-off">8시간</div>
+            <div class="am-timer-btn am-timer-off">∞</div>
+          </div>
+          <div class="am-playing-bar">
+            <div><div class="am-pb-left">🌙 브람스 자장가</div><div class="am-pb-sub">재생 중 · 42분 남음</div></div>
+            <div class="am-stop-btn">⏹ 정지</div>
+          </div>
+        </div>
+      </div>
+      <div class="phone-caption">자장가 &amp; 백색소음 모달 (뷰어폰)</div>
+    </div>
+    <div class="ann-list">
+      <div class="ann-item"><div class="ann-badge">A</div><div><div class="ann-title">🌬️ 헤더 백색소음 버튼</div><div class="ann-desc">뷰어폰 헤더 우상단의 <strong>🌬️ 백색소음</strong> 버튼(영어 모드에서는 <strong>SOUNDS</strong>)을 누르면 이 모달이 화면 아래에서 슬라이드 업으로 올라와요. 재생 중일 때는 버튼이 주황색으로 하이라이트돼요.</div><div class="dc-tip"><div class="tip-dot"></div>영상 연결 전에 누르면 "영상 먼저 시작해주세요" 안내가 떠요</div></div></div>
+      <div class="ann-item"><div class="ann-badge">B</div><div><div class="ann-title">🎵 자장가 / 🌬️ 백색소음 탭</div><div class="ann-desc">상단에 두 개의 탭이 있어요. 탭을 바꿔도 재생 중인 트랙은 그대로 유지되고, 트랙 목록만 바뀌어요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">C</div><div><div class="ann-title">트랙 9종</div><div class="ann-desc"><strong>자장가 3곡</strong>: 🌙 브람스 자장가 · ✨ 슈베르트 세레나데 · 🎻 파헨벨 캐논<br><strong>백색소음 6종</strong>: ⚪ White Noise · 🌸 Pink Noise · 🟤 Brown Noise · 🌧️ Rain · 🌊 Ocean · 💤 Deep Sleep<br>각 트랙은 카드로 표시되고, 재생 중인 트랙은 주황색 테두리로 하이라이트돼요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">D</div><div><div class="ann-title">🔄 한 번에 1곡만 재생</div><div class="ann-desc">트랙은 <strong>배타적으로 재생</strong>돼요. 자장가를 듣다가 다른 트랙(예: Rain)을 누르면 자장가는 자동으로 멈추고 새 트랙이 재생돼요. 동시에 여러 곡이 겹치지 않아요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">E</div><div><div class="ann-title">🔊 볼륨 슬라이더</div><div class="ann-desc">0~100% 사이에서 조절해요. 트랙별로 미리 측정된 음량(LUFS) 보정이 적용되어 있어서, 트랙을 바꿔도 갑자기 커지거나 작아지지 않아요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">F</div><div><div class="ann-title">⏰ 타이머 4종</div><div class="ann-desc"><strong>30분 / 1시간 / 8시간 / ∞ 무한</strong> 중 선택해요. 설정한 시간이 지나면 자동으로 정지돼요. ∞는 수동 정지할 때까지 계속 재생.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">G</div><div><div class="ann-title">⏹ 재생바 + 정지 버튼</div><div class="ann-desc">현재 재생 중인 트랙 이름과 남은 시간이 하단에 표시돼요. 빨간 정지 버튼을 누르면 즉시 음악이 꺼져요.</div></div></div>
+      <div class="ann-item"><div class="ann-badge">!</div><div><div class="ann-title">🔇 음악 재생 중 울음 감지는 자동 일시정지</div><div class="ann-desc">자장가/백색소음이 재생되는 동안에는 마이크가 자기 소리를 잡아서 울음으로 오인하지 않도록, <strong>울음 감지가 자동으로 일시정지</strong>돼요. 얼굴 감지·온습도 알림은 그대로 정상 작동해요.</div></div></div>
+      <div class="tip-box"><strong>💡 어떻게 소리가 나오나요?</strong><br>뷰어폰에서 트랙을 고르면 P2P 채널로 명령이 허브폰으로 전송되고, <strong>허브폰 스피커</strong>에서 음악이 재생돼요. 뷰어폰은 컨트롤만 담당해요. 그래서 부모님은 거실에서 조용히 트랙을 바꿀 수 있고, 음악은 아기방에서만 들려요.<br><br><strong>🎚️ 음량 보정 — LUFS</strong>&nbsp; 각 트랙은 LUFS 측정으로 음량이 맞춰져 있어요. 자장가에서 백색소음으로 넘어가도 갑자기 시끄러워지지 않아요.</div>
+    </div>
+  </div>
+</div>
+<div class="pg-footer">Owly View 사용 설명서 · 11 / 자장가 &amp; 백색소음 &nbsp;|&nbsp; ← 10 · 둥지 설정 &nbsp;&nbsp; 🦉 매뉴얼 끝</div>
+<div class="section-nav"><a href="#toc" class="nav-btn">↑ 목차로</a></div>
+</section>
 
 </body>
 </html>
