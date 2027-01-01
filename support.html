@@ -1,305 +1,61 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Owly View — Support</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Owly View — 고객 지원 · Support</title>
+<meta name="description" content="오울리뷰 문의와 자주 묻는 질문 · Owly View support and FAQ">
+<meta property="og:title" content="Owly View — 고객 지원 · Support"><meta property="og:description" content="오울리뷰 문의와 자주 묻는 질문 · Owly View support and FAQ">
+<meta property="og:image" content="https://owlyview.github.io/owly-manual/img/og.jpg"><meta property="og:url" content="https://owlyview.github.io/owly-manual/support.html">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
-    background: linear-gradient(180deg, #1a0902 0%, #2e1005 100%);
-    color: #f5e6d3;
-    min-height: 100vh;
-    padding: 24px 16px;
-    line-height: 1.6;
-  }
-  .container { max-width: 720px; margin: 0 auto; }
-  .lang-toggle {
-    display: flex;
-    justify-content: flex-end;
-    gap: 8px;
-    margin-bottom: 24px;
-  }
-  .lang-toggle button {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    color: #f5e6d3;
-    padding: 6px 14px;
-    border-radius: 18px;
-    font-size: 13px;
-    cursor: pointer;
-    transition: all 0.2s;
-  }
-  .lang-toggle button.active {
-    background: rgba(245, 197, 66, 0.2);
-    border-color: rgba(245, 197, 66, 0.4);
-    color: #f5c542;
-  }
-  .header {
-    text-align: center;
-    padding: 32px 16px 40px;
-  }
-  .owl { font-size: 56px; margin-bottom: 12px; }
-  h1 {
-    font-size: 28px;
-    color: #f5c542;
-    margin-bottom: 8px;
-    font-weight: 600;
-  }
-  .subtitle {
-    font-size: 14px;
-    color: rgba(245, 230, 211, 0.7);
-  }
-  .card {
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 16px;
-    padding: 24px;
-    margin-bottom: 16px;
-  }
-  .card h2 {
-    font-size: 18px;
-    color: #f5c542;
-    margin-bottom: 12px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .card p { color: rgba(245, 230, 211, 0.85); font-size: 15px; margin-bottom: 8px; }
-  .email-box {
-    background: rgba(245, 197, 66, 0.1);
-    border: 1px solid rgba(245, 197, 66, 0.3);
-    border-radius: 12px;
-    padding: 16px;
-    text-align: center;
-    margin-top: 12px;
-  }
-  .email-box a {
-    color: #f5c542;
-    text-decoration: none;
-    font-size: 18px;
-    font-weight: 600;
-    word-break: break-all;
-  }
-  .email-box .hint {
-    color: rgba(245, 230, 211, 0.6);
-    font-size: 12px;
-    margin-top: 6px;
-  }
-  .link-list { list-style: none; padding: 0; }
-  .link-list li {
-    padding: 12px 16px;
-    background: rgba(255, 255, 255, 0.03);
-    border-radius: 10px;
-    margin-bottom: 8px;
-    transition: background 0.2s;
-  }
-  .link-list li:hover { background: rgba(255, 255, 255, 0.06); }
-  .link-list a {
-    color: #f5e6d3;
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .link-list a:hover { color: #f5c542; }
-  details {
-    background: rgba(255, 255, 255, 0.03);
-    border-radius: 10px;
-    margin-bottom: 8px;
-    overflow: hidden;
-  }
-  summary {
-    padding: 14px 16px;
-    cursor: pointer;
-    color: #f5e6d3;
-    font-weight: 500;
-    font-size: 15px;
-    list-style: none;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  summary::-webkit-details-marker { display: none; }
-  summary::after { content: '+'; color: #f5c542; font-size: 20px; transition: transform 0.2s; }
-  details[open] summary::after { content: '−'; }
-  details p {
-    padding: 0 16px 16px;
-    color: rgba(245, 230, 211, 0.8);
-    font-size: 14px;
-  }
-  .new-badge {
-    display: inline-block;
-    background: rgba(245, 197, 66, 0.2);
-    color: #fbbf24;
-    font-size: 10px;
-    font-weight: 700;
-    padding: 2px 7px;
-    border-radius: 10px;
-    margin-left: 6px;
-    letter-spacing: 0.5px;
-    vertical-align: middle;
-  }
-  .footer {
-    text-align: center;
-    padding: 32px 16px;
-    color: rgba(245, 230, 211, 0.5);
-    font-size: 12px;
-  }
-  .footer a { color: rgba(245, 197, 66, 0.7); text-decoration: none; }
-  .footer a:hover { color: #f5c542; }
-  [data-lang="en"] { display: none; }
-  body.en [data-lang="ko"] { display: none; }
-  body.en [data-lang="en"] { display: block; }
+:root{--bg:#F8F1E2;--card:#FFFDF7;--ink:#3A2313;--dim:#7A5F4A;--line:#E8DAC0;--accent:#A9571A;--gold:#C79A4B;--night:#24170F}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto}a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.hero{background:var(--night);color:#FFF6E4}
+.hero .in{max-width:1040px;margin:0 auto}
+.hero .in>img{width:100%}
+@media(min-width:1041px){.hero .in>img{-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}}
+.hero .t{padding:26px 20px 34px;text-align:center}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.3;margin:0 0 8px;letter-spacing:-.02em;text-wrap:balance}
+.hero p{margin:0 auto;max-width:34em;color:#E5D2B4}
+.lang{display:inline-flex;gap:6px;margin-top:18px;border:1px solid #6A513C;border-radius:99px;padding:4px}
+.lang a{color:#E5D2B4;text-decoration:none;padding:4px 16px;border-radius:99px;font-size:14px}
+.lang a[aria-current]{background:#FFF6E4;color:var(--ink);font-weight:700}
+nav.toc{position:sticky;top:0;z-index:5;background:rgba(248,241,226,.96);border-bottom:1px solid var(--line)}
+nav.toc div{max-width:1040px;margin:0 auto;display:flex;gap:8px;overflow-x:auto;padding:10px 20px;scrollbar-width:none}
+nav.toc a{flex:none;font-size:14px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 14px}
+main{max-width:1040px;margin:0 auto;padding:8px 20px 60px}
+section{padding:44px 0;border-bottom:1px solid var(--line)}section:last-child{border:0}
+h2{font-size:clamp(22px,3.4vw,30px);line-height:1.35;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:18px;margin:26px 0 6px}h3+p{margin-top:0}.row>div>h3:first-child{margin-top:0}
+.lead{color:var(--dim);margin:0 0 18px;max-width:38em}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:start}
+.row>*{min-width:0}
+.ph{width:250px;margin:0;justify-self:center}
+.ph .f{border:7px solid var(--ink);border-radius:30px;overflow:hidden;background:var(--bg);box-shadow:0 14px 34px rgba(58,35,19,.16)}
+.ph figcaption{font-size:13px;color:var(--dim);text-align:center;margin-top:10px}
+.two{display:flex;gap:22px;flex-wrap:wrap;justify-content:center}
+ol,ul{margin:0;padding-left:1.35em}li{margin:7px 0}li::marker{color:var(--accent);font-weight:700}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:20px 0 0}
+.note b:first-child{color:var(--accent)}
+table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child>*{border-bottom:0}
+th{white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 18px}
+summary{cursor:pointer;font-weight:700;padding:14px 0}details>*:not(summary){margin-top:0}details p:last-child,details ul:last-child{margin-bottom:16px}
+footer{background:var(--night);color:#CDB899;text-align:center;padding:28px 20px;font-size:14px}footer a{color:#F0D9AE}
+.btn{display:inline-block;background:var(--ink);color:#FFF6E4;text-decoration:none;border-radius:14px;padding:12px 22px;margin:6px 8px 6px 0;font-weight:700}
+.btn.s{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+@media(max-width:960px){.row:has(.two){grid-template-columns:1fr}.two{justify-content:flex-start}}
+@media(max-width:720px){.row{grid-template-columns:1fr;gap:26px}.ph{width:min(230px,70vw)}.two{gap:4%;justify-content:center;flex-wrap:nowrap}.two .ph{width:48%}.two .f{border-width:5px;border-radius:22px}section{padding:34px 0}th{white-space:normal;min-width:5.6em}}
 </style>
 </head>
 <body>
-<div class="container">
-
-<div class="lang-toggle">
-  <button id="btn-ko" class="active" onclick="setLang('ko')">🇰🇷 한국어</button>
-  <button id="btn-en" onclick="setLang('en')">🇺🇸 English</button>
-</div>
-
-<div class="header">
-  <div class="owl">🦉</div>
-  <h1 data-lang="ko">고객 지원</h1>
-  <h1 data-lang="en">Support</h1>
-  <p class="subtitle" data-lang="ko">Owly View · 오울리뷰</p>
-  <p class="subtitle" data-lang="en">Owly View — AI Baby Monitor</p>
-</div>
-
-<!-- Contact -->
-<div class="card">
-  <h2 data-lang="ko">📧 문의하기</h2>
-  <h2 data-lang="en">📧 Contact Us</h2>
-  <p data-lang="ko">앱 사용 중 문제가 있거나 제안사항이 있으면 언제든 이메일로 연락주세요. 보통 2~3일 내에 답변드려요.</p>
-  <p data-lang="en">If you have any issues or suggestions while using the app, feel free to email us. We usually respond within 2-3 days.</p>
-  <div class="email-box">
-    <a href="mailto:owlyview@gmail.com">owlyview@gmail.com</a>
-    <div class="hint" data-lang="ko">탭하면 메일 앱이 열려요</div>
-    <div class="hint" data-lang="en">Tap to open your mail app</div>
-  </div>
-</div>
-
-<!-- Manual links -->
-<div class="card">
-  <h2 data-lang="ko">📖 사용 설명서</h2>
-  <h2 data-lang="en">📖 User Manual</h2>
-  <p data-lang="ko">앱 사용법 전체를 정리해놨어요. 자장가·백색소음, 소아과용 PDF 등 최근 추가된 기능까지 모두 담겨 있어요.</p>
-  <p data-lang="en">A complete guide to using the app — including the latest features like Lullabies &amp; White Noise and Pediatric PDF export.</p>
-  <ul class="link-list">
-    <li><a href="https://owlyview.github.io/owly-manual/index.html">🇰🇷 한국어 사용 설명서</a></li>
-    <li><a href="https://owlyview.github.io/owly-manual/en.html">🇺🇸 English User Manual</a></li>
-  </ul>
-</div>
-
-<!-- FAQ -->
-<div class="card">
-  <h2 data-lang="ko">❓ 자주 묻는 질문</h2>
-  <h2 data-lang="en">❓ Frequently Asked Questions</h2>
-
-  <div data-lang="ko">
-    <details>
-      <summary>두 폰이 연결이 안 돼요</summary>
-      <p>두 폰이 모두 같은 Wi-Fi 네트워크에 연결되어 있는지 확인해주세요. 한 쪽이 모바일 데이터를 사용 중이면 P2P 연결이 어려울 수 있어요. 또한 일부 공유기는 "AP 격리" 기능이 켜져 있으면 같은 Wi-Fi라도 기기끼리 연결되지 않을 수 있어요. 공유기 설정에서 AP 격리를 꺼주세요.</p>
-    </details>
-    <details>
-      <summary>아기 영상이 외부 서버로 전송되나요?</summary>
-      <p>아니요. Owly View는 WebRTC P2P 방식으로 두 폰이 직접 통신하기 때문에, 영상과 음성은 우리 서버를 거치지 않아요. 우리는 영상을 저장하지도, 열람하지도, 처리하지도 않습니다.</p>
-    </details>
-    <details>
-      <summary>알림이 안 와요</summary>
-      <p>뷰어폰의 오울리뷰 알림 권한이 허용되어 있는지 확인해주세요. 설정 → 앱 → Owly View → 알림에서 켤 수 있어요. 또한 둥지 설정에서 "백그라운드 알림"이 켜져 있어야 화면이 꺼졌을 때도 알림이 와요.</p>
-    </details>
-    <details>
-      <summary>🌬️ 자장가 · 백색소음은 어떻게 써요?<span class="new-badge">NEW</span></summary>
-      <p>뷰어폰 헤더 오른쪽 위 <strong>🌬️ 백색소음</strong> 버튼을 누르면 모달이 올라와요. 자장가 3곡(브람스·슈베르트·파헨벨)과 백색소음 6종(화이트·핑크·브라운·빗소리·파도·딥슬립)이 있어요. 트랙을 고르면 <strong>허브폰 스피커</strong>에서 재생돼요 — 뷰어폰은 리모컨 역할만 합니다. 볼륨과 타이머(30분 / 1시간 / 8시간 / 무한)도 뷰어폰에서 조절돼요.<br><br>참고: 음악 재생 중에는 우는 소리 감지가 자동으로 일시정지돼요(마이크가 자기 소리를 우는 소리로 잡지 않도록). 얼굴 감지와 온·습도 알림은 정상 동작합니다.<br><br>영상이 연결되기 전에 누르면 "영상 먼저 시작해주세요" 안내가 떠요. 자세한 사용법은 사용 설명서의 <strong>11번 페이지(자장가 &amp; 백색소음)</strong>를 참고해주세요.</p>
-    </details>
-    <details>
-      <summary>📤 소아과용 PDF는 어떻게 만들어요?<span class="new-badge">NEW</span></summary>
-      <p>육아 상자 메인 화면 맨 아래의 보라색 <strong>📤 소아과용 PDF 만들기</strong> 버튼을 누르세요. 지난 일주일의 응아·수유·수면·체온·약·성장 데이터를 한 페이지 PDF로 묶어줘요. 의사 선생님이 5초 안에 훑어볼 수 있게 디자인했어요.<br><br>오늘 기록 타임라인에 길게 눌러 적어둔 메모(예: "응아가 평소보다 묽음")도 PDF에 같이 들어가니, 진료 직전에 만들어서 보여주시면 진료 시간이 훨씬 단축돼요.</p>
-    </details>
-    <details>
-      <summary>육아 상자 데이터가 사라졌어요</summary>
-      <p>육아 상자 데이터는 기기에만 저장돼요. 앱을 삭제하거나 기기를 바꾸면 사라질 수 있어요. 4개 카드(🍼 수유 · 🌙 수면 · 💩 기저귀 · ❤️ 건강) 모두 해당돼요. 육아 상자 → 데이터 관리 → 백업으로 미리 저장해두시는 걸 권장드려요.</p>
-    </details>
-    <details>
-      <summary>이 앱이 의료기기인가요?</summary>
-      <p>아니요. Owly View는 모니터링 보조 도구이며 의료기기가 아니에요. 영아돌연사증후군(SIDS) 등 어떤 질환도 진단하거나 예방하지 않습니다. 소아과용 PDF 기능 역시 진료 보조 자료일 뿐, 진단 결과가 아니에요. 어떤 모니터도 보호자의 직접 관찰을 대체할 수 없다는 점 꼭 기억해주세요.</p>
-    </details>
-    <details>
-      <summary>데이터를 모두 삭제하고 싶어요</summary>
-      <p>육아 상자 → 데이터 관리 → 모든 기록 삭제로 로컬 데이터를 초기화할 수 있어요. 앱을 완전히 삭제하면 기기에 저장된 모든 데이터가 사라집니다. 추가 데이터 삭제 요청은 owlyview@gmail.com으로 연락주세요.</p>
-    </details>
-  </div>
-
-  <div data-lang="en">
-    <details>
-      <summary>The two phones won't connect</summary>
-      <p>Make sure both phones are on the same Wi-Fi network. If one phone is on cellular data, P2P connection may not work. Also, some routers have "AP Isolation" enabled, which prevents devices on the same Wi-Fi from connecting to each other. Please disable AP Isolation in your router settings.</p>
-    </details>
-    <details>
-      <summary>Is my baby's video sent to your servers?</summary>
-      <p>No. Owly View uses direct phone-to-phone WebRTC P2P connection. Video and audio do not pass through our servers. We do not store, view, or process your video.</p>
-    </details>
-    <details>
-      <summary>I'm not receiving notifications</summary>
-      <p>Please make sure notifications are enabled for Owly View on the Viewer phone. Go to Settings → Owly View → Notifications. Also, in the in-app Nest Settings, make sure "Background Notifications" is enabled to receive alerts when the screen is off.</p>
-    </details>
-    <details>
-      <summary>🌬️ How do I use Lullabies &amp; White Noise?<span class="new-badge">NEW</span></summary>
-      <p>Tap the <strong>🌬️ SOUNDS</strong> button at the top-right of the Viewer phone header, and a modal slides up. There are 3 lullabies (Brahms, Schubert, Pachelbel) and 6 white noise tracks (White, Pink, Brown, Rain, Ocean, Deep Sleep). When you pick a track, the audio plays through the <strong>Hub phone's speaker</strong> — the Viewer phone is just the remote control. Volume and timer (30 min / 1 hr / 8 hr / ∞) can also be adjusted from the Viewer.<br><br>Note: while music is playing, cry detection auto-pauses (so the mic doesn't pick up its own audio as crying). Face detection and temperature/humidity alerts continue to work normally.<br><br>If you tap the button before the video connects, you'll see "Start video first." For full details, see <strong>page 11 (Lullabies &amp; White Noise)</strong> in the user manual.</p>
-    </details>
-    <details>
-      <summary>📤 How do I make the Pediatric PDF?<span class="new-badge">NEW</span></summary>
-      <p>At the bottom of the Baby Care Box main screen, tap the purple <strong>📤 Make Pediatric PDF</strong> button. It bundles your last week of diaper, feeding, sleep, temperature, medication, and growth data into a one-page PDF, designed so a pediatrician can scan it in 5 seconds.<br><br>Memos you've added by long-pressing entries on today's timeline (e.g., "softer than usual") are also included in the PDF — so making it right before a visit will save you significant time at the doctor's office.</p>
-    </details>
-    <details>
-      <summary>My Baby Care Box data disappeared</summary>
-      <p>Baby Care Box data is stored only on your device. It may be lost if you uninstall the app or change devices. All 4 cards (🍼 Feeding · 🌙 Sleep · 💩 Diaper · ❤️ Health) are affected. We recommend backing up via Baby Care Box → Data Management → Backup.</p>
-    </details>
-    <details>
-      <summary>Is this a medical device?</summary>
-      <p>No. Owly View is a monitoring aid, not a medical device. It does not diagnose or prevent any condition, including SIDS. The Pediatric PDF feature is also just a reference for your doctor's visit, not a diagnostic result. Please remember that no monitor can replace direct supervision by a caregiver.</p>
-    </details>
-    <details>
-      <summary>I want to delete all my data</summary>
-      <p>You can clear local data via Baby Care Box → Data Management → Delete All Records. Uninstalling the app will remove all data stored on your device. For additional data deletion requests, please contact owlyview@gmail.com.</p>
-    </details>
-  </div>
-</div>
-
-<!-- Privacy -->
-<div class="card">
-  <h2 data-lang="ko">🔒 개인정보 처리방침</h2>
-  <h2 data-lang="en">🔒 Privacy Policy</h2>
-  <p data-lang="ko">Owly View가 어떤 정보를 어떻게 다루는지 자세히 보실 수 있어요.</p>
-  <p data-lang="en">Read about how Owly View handles your information.</p>
-  <ul class="link-list">
-    <li><a href="https://owlyview.github.io/owly-privacy/">📄 Privacy Policy / 개인정보 처리방침</a></li>
-  </ul>
-</div>
-
-<div class="footer">
-  <p>© 2026 Owly View · <a href="mailto:owlyview@gmail.com">owlyview@gmail.com</a></p>
-</div>
-
-</div>
-
-<script>
-function setLang(lang) {
-  document.body.classList.toggle('en', lang === 'en');
-  document.documentElement.lang = lang;
-  document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
-  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-}
-// Auto-detect browser language on first load
-if (navigator.language && !navigator.language.startsWith('ko')) {
-  setLang('en');
-}
-</script>
-
+<header class="hero"><div class="in"><div class="t" style="padding-top:38px"><img src="img/icon.png" width="84" height="84" alt="" style="width:84px;border-radius:20px;margin:0 auto 14px"><h1>오울리뷰 고객 지원 · Support</h1><p>아기 백색소음기 그리고 홈캠<br>Baby white noise and home cam</p><div class="lang"><a href="#ko" data-l="ko">한국어</a><a href="#en" data-l="en">English</a></div></div></div></header><main><section id="ko" lang="ko"><h2>고객 지원</h2><p class="lead">문제가 있거나 바라는 점이 있으면 메일로 알려 주세요. 보통 2~3일 안에 답장해 드려요.</p><p><a class="btn" href="mailto:owlyview@gmail.com">메일 보내기</a><a class="btn s" href="index.html">사용 설명서</a></p><p>owlyview@gmail.com · 폰 기종과 앱 버전을 같이 적어 주시면 더 빨리 도와드릴 수 있어요.</p><h3>자주 묻는 질문</h3><details><summary>로그인하지 않아도 쓸 수 있나요?</summary><p>네. 백색소음기는 로그인 없이 바로 쓸 수 있어요. 두 폰을 잇는 홈캠은 로그인이 필요해요.</p></details><details><summary>소리가 안 나요</summary><ul><li>폰의 미디어 볼륨을 올려 주세요.</li><li>아기 방 폰에서 나오게 하려면 둥지 폰이 켜져 있고 방송 중이거나 "소리만 틀기" 화면이어야 해요.</li><li>새로 생긴 소리는 두 폰 모두 최신 버전이어야 나와요.</li></ul></details><details><summary>두 폰이 연결되지 않아요</summary><ul><li>둥지 폰에서 방송을 시작했는지 봐 주세요.</li><li>두 폰이 모두 인터넷에 연결되어 있는지 확인해 주세요.</li><li>같은 와이파이인데 외출로 연결되면 공유기의 "AP 격리" 기능이 켜져 있을 수 있어요. 공유기 설정에서 꺼 주세요.</li><li>두 폰의 앱을 최신 버전으로 업데이트해 주세요.</li></ul></details><details><summary>울음 알림이 안 와요</summary><ul><li>거울 폰의 설정에서 오울리뷰 알림이 허용되어 있는지 봐 주세요.</li><li>둥지 설정의 <b>백그라운드 감지</b>를 켜 주세요.</li><li>소리를 트는 동안에는 울음 감지를 쉬어요. <b>5분마다 잠깐 감지</b>를 켜면 그사이에도 울음을 들어요.</li></ul></details><details><summary>알림이 너무 자주 와요</summary><p>둥지 설정의 <b>AI 소리 분석</b>에서 숫자를 올리면 더 큰 소리에만 알려드려요.</p></details><details><summary>영상이 서버에 저장되나요?</summary><p>아니요. 집 와이파이에서는 두 폰이 직접 연결돼요. 집 밖에서는 중계 서버를 거치지만 암호화되어 있어 내용을 볼 수 없고, 저장하지도 않아요.</p></details><details><summary>집 밖에서도 볼 수 있나요?</summary><p>네. 외출 시간을 써서 LTE·5G로 볼 수 있어요. 남은 시간과 더 받는 방법은 앱의 <b>외출 시간</b>에 나와요.</p></details><details><summary>폰을 바꿨거나 앱을 다시 깔았어요</summary><p>같은 계정으로 로그인하고 쓰던 둥지를 고르면 가족과 초대가 그대로 이어져요. 울음 순간 사진과 수면 리포트는 폰 안에만 있어서 옮겨지지 않아요.</p></details><details><summary>계정을 지우고 싶어요</summary><p>앱의 <b>둥지 설정 › 계정 › 계정 삭제</b>에서 지울 수 있어요. 앱을 쓸 수 없으면 <a href="https://owlyview-legal.web.app/delete-account">삭제 요청 페이지</a>를 이용해 주세요.</p></details><details><summary>의료기기인가요?</summary><p>아니요. 오울리뷰는 의료기기나 안전장치가 아니에요. 어떤 질환도 진단하거나 막지 못하며, 보호자가 직접 확인하는 일을 대신하지 않아요.</p></details><p style="margin-top:20px"><a href="https://owlyview-legal.web.app/privacy">개인정보 처리방침</a></p></section><section id="en" lang="en"><h2>Support</h2><p class="lead">If something isn't working or you have an idea, send us an email. We usually reply within 2 to 3 days.</p><p><a class="btn" href="mailto:owlyview@gmail.com">Email us</a><a class="btn s" href="en.html">User guide</a></p><p>owlyview@gmail.com · Telling us your phone model and app version helps us help you faster.</p><h3>Frequently asked questions</h3><details><summary>Can I use it without signing in?</summary><p>Yes. White noise works right away without signing in. The home cam, which connects two phones, needs you to sign in.</p></details><details><summary>I can't hear any sound</summary><ul><li>Turn up the media volume on the phone.</li><li>To play in the baby's room, the nest phone must be on and either broadcasting or showing "Sound only".</li><li>Newly added sounds need the latest version on both phones.</li></ul></details><details><summary>The two phones won't connect</summary><ul><li>Check that the nest phone has started broadcasting.</li><li>Check that both phones are online.</li><li>If both are on the same Wi-Fi but connect as away, your router may have "AP isolation" turned on. Turn it off in the router settings.</li><li>Update the app on both phones.</li></ul></details><details><summary>I'm not getting cry alerts</summary><ul><li>Allow notifications for Owly View on the mirror phone.</li><li>Turn on <b>Background Detection</b> in Settings.</li><li>Cry detection pauses while a sound is playing. Turn on <b>Listen every 5 min</b> to keep listening in between.</li></ul></details><details><summary>I get too many alerts</summary><p>Raise the level under <b>AI Sound Analysis</b> in Settings. You will be alerted only for louder sounds.</p></details><details><summary>Is video stored on a server?</summary><p>No. On home Wi-Fi the two phones connect directly. Away from home, video passes through a relay server, but it is encrypted, can't be viewed there and is not stored.</p></details><details><summary>Can I watch away from home?</summary><p>Yes, over LTE or 5G using away time. Open <b>Away time</b> in the app to see what is left and how to get more.</p></details><details><summary>I changed phones or reinstalled the app</summary><p>Sign in with the same account and choose the nest you used before. Your family and invites carry over. Cry moment photos and sleep reports are kept only on each phone, so they don't move.</p></details><details><summary>How do I delete my account?</summary><p>Go to <b>Settings › Account › Delete account</b> in the app. If you can't use the app, use the <a href="https://owlyview-legal.web.app/delete-account">deletion request page</a>.</p></details><details><summary>Is this a medical device?</summary><p>No. Owly View is not a medical or safety device. It does not diagnose or prevent any condition and does not replace checking on your baby in person.</p></details><p style="margin-top:20px"><a href="https://owlyview-legal.web.app/privacy">Privacy policy</a></p></section></main><footer>© 2027 Owly View · 오울리뷰 · <a href="mailto:owlyview@gmail.com">owlyview@gmail.com</a></footer><script>(function(){var s={ko:document.getElementById('ko'),en:document.getElementById('en')};function show(l){for(var k in s)s[k].hidden=k!==l;document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(function(a){a.dataset.l===l?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')})}
+function pick(){var h=location.hash.slice(1);return s[h]?h:((navigator.language||'').indexOf('ko')===0?'ko':'en')}show(pick());addEventListener('hashchange',function(){show(pick());scrollTo(0,0)})})()</script>
 </body>
 </html>
